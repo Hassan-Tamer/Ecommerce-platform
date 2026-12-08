@@ -15,6 +15,7 @@ from .schemas import (
 from app.db.deps import get_db
 from app.db.models import User
 from app.notifications.emails import send_register_hello_background
+from app.observability import set_request_user
 from app.ratelimit import limiter
 
 router = APIRouter(prefix="/auth", tags=["auth"])
@@ -36,7 +37,7 @@ def register(
         password=body.password,
         confirm_password=body.confirm_password,
     )
-    request.state.user_id = login_response.user.id  # for the access log
+    set_request_user(request, login_response.user.id)
     set_refresh_cookie(response, refresh_token)
     background_tasks.add_task(
         send_register_hello_background,
@@ -52,7 +53,7 @@ def login(
     request: Request, response: Response, body: LoginRequest, db: Session = Depends(get_db)
 ):
     login_response, refresh_token = service.login_user(db, email=body.email, password=body.password)
-    request.state.user_id = login_response.user.id  # for the access log
+    set_request_user(request, login_response.user.id)
     set_refresh_cookie(response, refresh_token)
     return login_response
 
@@ -66,7 +67,7 @@ def refresh(
     if not refresh_token:
         raise HTTPException(status_code=401, detail="Invalid or expired token")
     login_response, next_refresh_token = service.refresh_user(db, refresh_token=refresh_token)
-    request.state.user_id = login_response.user.id  # for the access log
+    set_request_user(request, login_response.user.id)
     set_refresh_cookie(response, next_refresh_token)
     return login_response
 

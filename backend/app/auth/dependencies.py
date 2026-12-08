@@ -8,6 +8,7 @@ from app.enums import TokenType, UserRole
 from .jwt import decode_token
 from app.db.deps import get_db
 from app.db.models import User
+from app.observability import set_request_user
 
 _bearer = HTTPBearer()
 _bearer_optional = HTTPBearer(auto_error=False)
@@ -28,7 +29,7 @@ def get_current_user(
     if user is None:
         raise HTTPException(status_code=401, detail="Invalid or expired token")
 
-    request.state.user_id = user.id
+    set_request_user(request, user.id)
     return user
 
 

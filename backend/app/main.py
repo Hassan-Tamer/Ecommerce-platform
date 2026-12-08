@@ -28,12 +28,15 @@ from app.observability import (
     REQUEST_ID_HEADER,
     AccessLogMiddleware,
     configure_logging,
+    init_sentry,
     log_validation_error,
 )
 
 # After all imports, so libraries that attach their own handlers at import
 # time (e.g. LiteLLM) are routed through ours instead.
 configure_logging()
+# Before the app is created, so the FastAPI integration instruments it.
+init_sentry()
 
 
 def rate_limit_exceeded_handler(request: Request, exc: RateLimitExceeded) -> JSONResponse:
