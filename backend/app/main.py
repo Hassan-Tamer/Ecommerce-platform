@@ -7,6 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from slowapi.errors import RateLimitExceeded
 from slowapi.middleware import SlowAPIMiddleware
+from starlette.middleware import Middleware
 
 from app.announcements import admin_router as announcements_admin_router
 from app.announcements import router as announcements_router
@@ -42,26 +43,33 @@ def rate_limit_exceeded_handler(request: Request, exc: RateLimitExceeded) -> JSO
     )
 
 
-app = FastAPI(title="E-commerce API")
+app = FastAPI(
+    title="E-commerce API",
+    # First = outermost: a request passes through these top to bottom, the
+    # response bottom to top.
+    middleware=[
+        # Outermost, so every response (our 500s included) gets CORS headers.
+        Middleware(
+            CORSMiddleware,
+            allow_origins=[
+                "http://localhost:5173",
+                "http://127.0.0.1:5173",
+            ],
+            allow_credentials=True,
+            allow_methods=["*"],
+            allow_headers=["*"],
+            expose_headers=[REQUEST_ID_HEADER],
+        ),
+        # Before the access log, so the ID exists when its line is written.
+        Middleware(CorrelationIdMiddleware, header_name=REQUEST_ID_HEADER),
+        # Before rate limiting, so 429s are logged too.
+        Middleware(AccessLogMiddleware),
+        Middleware(SlowAPIMiddleware),
+    ],
+)
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, rate_limit_exceeded_handler)
 app.add_exception_handler(RequestValidationError, log_validation_error)
-# Last added = outermost. Order: CORS -> CorrelationId -> AccessLog -> SlowAPI
-# -> routes, so 429s are logged with a request id and CORS wraps every response.
-app.add_middleware(SlowAPIMiddleware)
-app.add_middleware(AccessLogMiddleware)
-app.add_middleware(CorrelationIdMiddleware, header_name=REQUEST_ID_HEADER)
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
-    expose_headers=[REQUEST_ID_HEADER],
-)
 
 app.include_router(auth_router, tags=["auth"])
 app.include_router(products_router)
