@@ -1,6 +1,6 @@
 """FastAPI dependencies for auth (e.g. current user)."""
 
-from fastapi import Depends, HTTPException
+from fastapi import Depends, HTTPException, Request
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from sqlalchemy.orm import Session
 
@@ -14,6 +14,7 @@ _bearer_optional = HTTPBearer(auto_error=False)
 
 
 def get_current_user(
+    request: Request,
     credentials: HTTPAuthorizationCredentials = Depends(_bearer),
     db: Session = Depends(get_db),
 ) -> User:
@@ -27,19 +28,22 @@ def get_current_user(
     if user is None:
         raise HTTPException(status_code=401, detail="Invalid or expired token")
 
+    request.state.user_id = user.id
     return user
 
 
 def get_optional_current_user(
+    request: Request,
     credentials: HTTPAuthorizationCredentials | None = Depends(_bearer_optional),
     db: Session = Depends(get_db),
 ) -> User | None:
     if credentials is None:
         return None
-    return get_current_user(credentials=credentials, db=db)
+    return get_current_user(request=request, credentials=credentials, db=db)
 
 
 def get_current_admin(
+    request: Request,
     credentials: HTTPAuthorizationCredentials = Depends(_bearer),
     db: Session = Depends(get_db),
 ) -> User:
@@ -49,7 +53,7 @@ def get_current_admin(
     if token_role != UserRole.ADMIN.value:
         raise HTTPException(status_code=403, detail="Admin access required")
 
-    user = get_current_user(credentials=credentials, db=db)
+    user = get_current_user(request=request, credentials=credentials, db=db)
     if user.role != UserRole.ADMIN.value:
         raise HTTPException(status_code=403, detail="Admin access required")
 

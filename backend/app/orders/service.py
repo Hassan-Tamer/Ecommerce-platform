@@ -1,3 +1,4 @@
+import logging
 from datetime import datetime, timezone
 from decimal import Decimal
 from typing import Any
@@ -24,6 +25,7 @@ from .schemas import (
     ShippingAddressIn,
 )
 
+logger = logging.getLogger(__name__)
 
 _ORDER_LOAD = (selectinload(Order.items),)
 
@@ -131,6 +133,7 @@ def create_order_from_cart(
     if idempotency_key is not None:
         existing = _find_by_idempotency(db, user_id=user.id, idempotency_key=idempotency_key)
         if existing is not None:
+            logger.info("Order replayed via idempotency key order_id=%s user_id=%s", existing.id, user.id)
             return _order_out(existing), False
 
     cart = cart_service.list_cart(db, user=user)
@@ -148,6 +151,10 @@ def create_order_from_cart(
         if product is None or not product.is_active:
             raise HTTPException(status_code=409, detail=f"Product {row.product_id} is unavailable")
         if row.quantity > product.stock_quantity:
+            logger.info(
+                "Order blocked by stock user_id=%s product_id=%s wanted=%s in_stock=%s",
+                user.id, product.id, row.quantity, product.stock_quantity,
+            )
             raise HTTPException(status_code=409, detail="Insufficient stock")
 
     subtotal = _money(cart.subtotal)
@@ -223,8 +230,13 @@ def create_order_from_cart(
             replay = _find_by_idempotency(db, user_id=user.id, idempotency_key=idempotency_key)
             if replay is not None:
                 return _order_out(replay), False
+        logger.warning("Order commit conflicted user_id=%s", user.id, exc_info=True)
         raise HTTPException(status_code=409, detail="Could not place order") from None
 
+    logger.info(
+        "Order created order_id=%s user_id=%s items=%s total=%s coupon=%s",
+        order.id, user.id, len(order_items), total, coupon_code or "-",
+    )
     loaded = _get_user_order(db, user=user, order_id=order.id)
     return _order_out(loaded), True
 

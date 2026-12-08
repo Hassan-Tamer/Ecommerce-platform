@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 import httpx
+from asgi_correlation_id import correlation_id
 from google.adk.agents.readonly_context import ReadonlyContext
 from google.adk.tools.openapi_tool import OpenAPIToolset
 from google.adk.tools.openapi_tool.openapi_spec_parser.rest_api_tool import (
@@ -51,10 +52,17 @@ def _load_spec(filename: str) -> dict[str, Any]:
 
 
 def _request_headers(ctx: ReadonlyContext) -> dict[str, str]:
+    headers: dict[str, str] = {}
+    # Tool calls reuse the user's request id, so they log under it. With the
+    # ASGI transport they also run in the same context: without this header
+    # the middleware would replace the outer request's id mid-request.
+    request_id = correlation_id.get()
+    if request_id:
+        headers["X-Request-ID"] = request_id
     auth = ctx.state.get(AUTH_HEADER_STATE_KEY)
-    if not auth:
-        return {}
-    return {"Authorization": str(auth)}
+    if auth:
+        headers["Authorization"] = str(auth)
+    return headers
 
 
 @lru_cache

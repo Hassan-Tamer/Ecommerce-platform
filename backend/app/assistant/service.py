@@ -101,6 +101,7 @@ async def reply_for_user(
         raise HTTPException(status_code=502, detail="Assistant failed to respond") from exc
 
     if not reply:
+        logger.warning("Assistant returned no final text for user %s", user.id)
         raise HTTPException(status_code=502, detail="Assistant returned an empty reply")
 
     try:

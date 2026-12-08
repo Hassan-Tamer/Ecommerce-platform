@@ -1,3 +1,5 @@
+import logging
+
 from argon2 import PasswordHasher
 from argon2.exceptions import VerifyMismatchError
 from fastapi import HTTPException, UploadFile
@@ -15,6 +17,8 @@ from .schemas import LoginResponse, MeUpdate, UserOut
 from app.db.models import User
 from app.storage import delete_object, media_url_from_stored, upload_user_avatar
 from app.storage.minio_storage import content_type_from_filename
+
+logger = logging.getLogger(__name__)
 
 _password_hasher = PasswordHasher()
 
@@ -87,6 +91,7 @@ def register_user(
     db.add(user)
     db.commit()
     db.refresh(user)
+    logger.info("User registered user_id=%s", user.id)
 
     return _issue_tokens(db, user)
 
@@ -96,8 +101,11 @@ def login_user(db: Session, *, email: str, password: str) -> tuple[LoginResponse
     user = db.scalar(select(User).where(User.email == email))
 
     if user is None or not verify_password(user.password, password):
+        # Repeated failures for one account point at password guessing.
+        logger.warning("Login failed email=%s known_user=%s", email, user is not None)
         raise HTTPException(status_code=401, detail="Invalid email or password")
 
+    logger.info("Login succeeded user_id=%s", user.id)
     return _issue_tokens(db, user)
 
 
