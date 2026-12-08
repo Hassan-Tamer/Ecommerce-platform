@@ -1,6 +1,8 @@
 import app.env  # noqa: F401 — load backend/.env before other app imports
 
+from asgi_correlation_id import CorrelationIdMiddleware
 from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from slowapi.errors import RateLimitExceeded
@@ -21,6 +23,16 @@ from app.wishlist import router as wishlist_router
 from app.orders import admin_router as orders_admin_router
 from app.orders import router as orders_router
 from app.assistant import router as assistant_router
+from app.observability import (
+    REQUEST_ID_HEADER,
+    AccessLogMiddleware,
+    configure_logging,
+    log_validation_error,
+)
+
+# After all imports, so libraries that attach their own handlers at import
+# time (e.g. LiteLLM) are routed through ours instead.
+configure_logging()
 
 
 def rate_limit_exceeded_handler(request: Request, exc: RateLimitExceeded) -> JSONResponse:
@@ -33,7 +45,12 @@ def rate_limit_exceeded_handler(request: Request, exc: RateLimitExceeded) -> JSO
 app = FastAPI(title="E-commerce API")
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, rate_limit_exceeded_handler)
+app.add_exception_handler(RequestValidationError, log_validation_error)
+# Last added = outermost. Order: CORS -> CorrelationId -> AccessLog -> SlowAPI
+# -> routes, so 429s are logged with a request id and CORS wraps every response.
 app.add_middleware(SlowAPIMiddleware)
+app.add_middleware(AccessLogMiddleware)
+app.add_middleware(CorrelationIdMiddleware, header_name=REQUEST_ID_HEADER)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -43,6 +60,7 @@ app.add_middleware(
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
+    expose_headers=[REQUEST_ID_HEADER],
 )
 
 app.include_router(auth_router, tags=["auth"])
