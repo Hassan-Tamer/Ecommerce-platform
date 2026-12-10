@@ -1,4 +1,6 @@
 from decimal import Decimal
+
+import sentry_sdk
 from sqlalchemy import select
 from sqlalchemy.orm import Session, selectinload
 
@@ -69,6 +71,7 @@ def add_cart_item(db: Session, *, user: User, product_id: int, quantity: int) ->
     new_quantity = quantity if row is None else row.quantity + quantity
 
     if new_quantity > product.stock_quantity:
+        sentry_sdk.metrics.count("cart.add", 1, attributes={"outcome": "insufficient_stock"})
         raise HTTPException(status_code=409, detail="Insufficient stock")
 
     if row is None:
@@ -78,6 +81,7 @@ def add_cart_item(db: Session, *, user: User, product_id: int, quantity: int) ->
         row.quantity = new_quantity
 
     db.commit()
+    sentry_sdk.metrics.count("cart.add", 1, attributes={"outcome": "added"})
     loaded = _get_cart_row(db, user=user, product_id=product_id)
     assert loaded is not None
     return _cart_line(loaded)

@@ -3,6 +3,7 @@ from __future__ import annotations
 import logging
 from functools import lru_cache
 
+import sentry_sdk
 from fastapi import HTTPException
 from google.adk.runners import Runner
 from google.adk.sessions import InMemorySessionService
@@ -15,6 +16,11 @@ from .schemas import AssistantMessageOut, parse_assistant_output
 from .tools import AUTH_HEADER_STATE_KEY
 
 logger = logging.getLogger(__name__)
+
+
+def _count_reply(outcome: str) -> None:
+    sentry_sdk.metrics.count("assistant.reply", 1, attributes={"outcome": outcome})
+
 
 _sessions_ready: set[str] = set()
 
@@ -98,14 +104,19 @@ async def reply_for_user(
                 reply = maybe
     except Exception as exc:
         logger.exception("Assistant request failed for user %s", user.id)
+        _count_reply("failed")
         raise HTTPException(status_code=502, detail="Assistant failed to respond") from exc
 
     if not reply:
         logger.warning("Assistant returned no final text for user %s", user.id)
+        _count_reply("empty")
         raise HTTPException(status_code=502, detail="Assistant returned an empty reply")
 
     try:
-        return parse_assistant_output(reply)
+        output = parse_assistant_output(reply)
     except ValueError as exc:
         logger.exception("Assistant output was not usable for user %s", user.id)
+        _count_reply("unusable")
         raise HTTPException(status_code=502, detail="Assistant returned an empty reply") from exc
+    _count_reply("ok")
+    return output

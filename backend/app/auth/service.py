@@ -1,5 +1,6 @@
 import logging
 
+import sentry_sdk
 from argon2 import PasswordHasher
 from argon2.exceptions import VerifyMismatchError
 from fastapi import HTTPException, UploadFile
@@ -92,6 +93,7 @@ def register_user(
     db.commit()
     db.refresh(user)
     logger.info("User registered user_id=%s", user.id)
+    sentry_sdk.metrics.count("auth.registered", 1)
 
     return _issue_tokens(db, user)
 
@@ -103,9 +105,11 @@ def login_user(db: Session, *, email: str, password: str) -> tuple[LoginResponse
     if user is None or not verify_password(user.password, password):
         # Repeated failures for one account point at password guessing.
         logger.warning("Login failed email=%s known_user=%s", email, user is not None)
+        sentry_sdk.metrics.count("auth.login", 1, attributes={"outcome": "failed"})
         raise HTTPException(status_code=401, detail="Invalid email or password")
 
     logger.info("Login succeeded user_id=%s", user.id)
+    sentry_sdk.metrics.count("auth.login", 1, attributes={"outcome": "success"})
     return _issue_tokens(db, user)
 
 

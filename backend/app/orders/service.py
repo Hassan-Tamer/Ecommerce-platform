@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 from decimal import Decimal
 from typing import Any
 
+import sentry_sdk
 from fastapi import HTTPException
 from sqlalchemy import delete, func, select
 from sqlalchemy.exc import IntegrityError
@@ -134,6 +135,8 @@ def create_order_from_cart(
         existing = _find_by_idempotency(db, user_id=user.id, idempotency_key=idempotency_key)
         if existing is not None:
             logger.info("Order replayed via idempotency key order_id=%s user_id=%s", existing.id, user.id)
+            # A retried request gets its existing order back: not a rejection.
+            sentry_sdk.metrics.count("order.replayed", 1)
             return _order_out(existing), False
 
     cart = cart_service.list_cart(db, user=user)
@@ -155,6 +158,7 @@ def create_order_from_cart(
                 "Order blocked by stock user_id=%s product_id=%s wanted=%s in_stock=%s",
                 user.id, product.id, row.quantity, product.stock_quantity,
             )
+            sentry_sdk.metrics.count("order.rejected", 1, attributes={"reason": "insufficient_stock"})
             raise HTTPException(status_code=409, detail="Insufficient stock")
 
     subtotal = _money(cart.subtotal)
@@ -231,12 +235,18 @@ def create_order_from_cart(
             if replay is not None:
                 return _order_out(replay), False
         logger.warning("Order commit conflicted user_id=%s", user.id, exc_info=True)
+        sentry_sdk.metrics.count("order.rejected", 1, attributes={"reason": "commit_conflict"})
         raise HTTPException(status_code=409, detail="Could not place order") from None
 
     logger.info(
         "Order created order_id=%s user_id=%s items=%s total=%s coupon=%s",
         order.id, user.id, len(order_items), total, coupon_code or "-",
     )
+    has_coupon = {"has_coupon": coupon_code is not None}
+    sentry_sdk.metrics.count("order.created", 1, attributes=has_coupon)
+    # Distributions, so Sentry shows the average and p90 order value and size.
+    sentry_sdk.metrics.distribution("order.total", float(total), attributes=has_coupon)
+    sentry_sdk.metrics.distribution("order.items", sum(i.quantity for i in order_items))
     loaded = _get_user_order(db, user=user, order_id=order.id)
     return _order_out(loaded), True
 
