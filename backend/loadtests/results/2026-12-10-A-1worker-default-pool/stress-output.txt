@@ -1,0 +1,2484 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: loadtests/shop.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 200 max VUs, 10m30s max duration (incl. graceful stop):
+              * default: Up to 200 looping VUs for 10m0s over 7 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+
+running (00m01.0s), 001/200 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 001/200 VUs  00m00.6s/10m00.0s
+
+running (00m02.0s), 002/200 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 002/200 VUs  00m01.6s/10m00.0s
+
+running (00m03.0s), 003/200 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 003/200 VUs  00m02.6s/10m00.0s
+
+running (00m04.0s), 003/200 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 003/200 VUs  00m03.6s/10m00.0s
+
+running (00m05.0s), 004/200 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 004/200 VUs  00m04.6s/10m00.0s
+
+running (00m06.0s), 005/200 VUs, 1 complete and 0 interrupted iterations
+default   [   1% ] 005/200 VUs  00m05.6s/10m00.0s
+
+running (00m07.0s), 006/200 VUs, 1 complete and 0 interrupted iterations
+default   [   1% ] 006/200 VUs  00m06.6s/10m00.0s
+
+running (00m08.0s), 007/200 VUs, 2 complete and 0 interrupted iterations
+default   [   1% ] 007/200 VUs  00m07.6s/10m00.0s
+
+running (00m09.0s), 008/200 VUs, 3 complete and 0 interrupted iterations
+default   [   1% ] 008/200 VUs  00m08.6s/10m00.0s
+
+running (00m10.0s), 008/200 VUs, 4 complete and 0 interrupted iterations
+default   [   2% ] 008/200 VUs  00m09.6s/10m00.0s
+
+running (00m11.0s), 009/200 VUs, 6 complete and 0 interrupted iterations
+default   [   2% ] 009/200 VUs  00m10.6s/10m00.0s
+
+running (00m12.0s), 010/200 VUs, 8 complete and 0 interrupted iterations
+default   [   2% ] 010/200 VUs  00m11.6s/10m00.0s
+
+running (00m13.0s), 011/200 VUs, 9 complete and 0 interrupted iterations
+default   [   2% ] 011/200 VUs  00m12.6s/10m00.0s
+
+running (00m14.0s), 012/200 VUs, 10 complete and 0 interrupted iterations
+default   [   2% ] 012/200 VUs  00m13.6s/10m00.0s
+
+running (00m15.0s), 012/200 VUs, 14 complete and 0 interrupted iterations
+default   [   2% ] 012/200 VUs  00m14.6s/10m00.0s
+
+running (00m16.0s), 013/200 VUs, 14 complete and 0 interrupted iterations
+default   [   3% ] 013/200 VUs  00m15.6s/10m00.0s
+
+running (00m17.0s), 014/200 VUs, 15 complete and 0 interrupted iterations
+default   [   3% ] 014/200 VUs  00m16.6s/10m00.0s
+
+running (00m18.0s), 015/200 VUs, 17 complete and 0 interrupted iterations
+default   [   3% ] 015/200 VUs  00m17.6s/10m00.0s
+
+running (00m19.0s), 016/200 VUs, 21 complete and 0 interrupted iterations
+default   [   3% ] 016/200 VUs  00m18.6s/10m00.0s
+
+running (00m20.0s), 017/200 VUs, 23 complete and 0 interrupted iterations
+default   [   3% ] 017/200 VUs  00m19.6s/10m00.0s
+
+running (00m21.0s), 017/200 VUs, 29 complete and 0 interrupted iterations
+default   [   3% ] 017/200 VUs  00m20.6s/10m00.0s
+
+running (00m22.0s), 018/200 VUs, 30 complete and 0 interrupted iterations
+default   [   4% ] 018/200 VUs  00m21.6s/10m00.0s
+
+running (00m23.0s), 019/200 VUs, 33 complete and 0 interrupted iterations
+default   [   4% ] 019/200 VUs  00m22.6s/10m00.0s
+
+running (00m24.0s), 020/200 VUs, 35 complete and 0 interrupted iterations
+default   [   4% ] 020/200 VUs  00m23.6s/10m00.0s
+
+running (00m25.0s), 021/200 VUs, 41 complete and 0 interrupted iterations
+default   [   4% ] 021/200 VUs  00m24.6s/10m00.0s
+
+running (00m26.0s), 021/200 VUs, 44 complete and 0 interrupted iterations
+default   [   4% ] 021/200 VUs  00m25.6s/10m00.0s
+
+running (00m27.0s), 022/200 VUs, 45 complete and 0 interrupted iterations
+default   [   4% ] 022/200 VUs  00m26.6s/10m00.0s
+
+running (00m28.0s), 023/200 VUs, 50 complete and 0 interrupted iterations
+default   [   5% ] 023/200 VUs  00m27.6s/10m00.0s
+
+running (00m29.0s), 024/200 VUs, 54 complete and 0 interrupted iterations
+default   [   5% ] 024/200 VUs  00m28.6s/10m00.0s
+
+running (00m30.0s), 025/200 VUs, 59 complete and 0 interrupted iterations
+default   [   5% ] 025/200 VUs  00m29.6s/10m00.0s
+
+running (00m31.0s), 026/200 VUs, 62 complete and 0 interrupted iterations
+default   [   5% ] 026/200 VUs  00m30.6s/10m00.0s
+
+running (00m32.0s), 026/200 VUs, 70 complete and 0 interrupted iterations
+default   [   5% ] 026/200 VUs  00m31.6s/10m00.0s
+
+running (00m33.0s), 027/200 VUs, 76 complete and 0 interrupted iterations
+default   [   5% ] 027/200 VUs  00m32.6s/10m00.0s
+
+running (00m34.0s), 028/200 VUs, 80 complete and 0 interrupted iterations
+default   [   6% ] 028/200 VUs  00m33.6s/10m00.0s
+
+running (00m35.0s), 029/200 VUs, 86 complete and 0 interrupted iterations
+default   [   6% ] 029/200 VUs  00m34.6s/10m00.0s
+
+running (00m36.0s), 030/200 VUs, 89 complete and 0 interrupted iterations
+default   [   6% ] 030/200 VUs  00m35.6s/10m00.0s
+
+running (00m37.0s), 030/200 VUs, 96 complete and 0 interrupted iterations
+default   [   6% ] 030/200 VUs  00m36.6s/10m00.0s
+
+running (00m38.0s), 031/200 VUs, 105 complete and 0 interrupted iterations
+default   [   6% ] 031/200 VUs  00m37.6s/10m00.0s
+
+running (00m39.0s), 032/200 VUs, 110 complete and 0 interrupted iterations
+default   [   6% ] 032/200 VUs  00m38.6s/10m00.0s
+
+running (00m40.0s), 033/200 VUs, 112 complete and 0 interrupted iterations
+default   [   7% ] 033/200 VUs  00m39.6s/10m00.0s
+
+running (00m41.0s), 034/200 VUs, 120 complete and 0 interrupted iterations
+default   [   7% ] 034/200 VUs  00m40.6s/10m00.0s
+
+running (00m42.0s), 035/200 VUs, 125 complete and 0 interrupted iterations
+default   [   7% ] 035/200 VUs  00m41.6s/10m00.0s
+
+running (00m43.0s), 035/200 VUs, 132 complete and 0 interrupted iterations
+default   [   7% ] 035/200 VUs  00m42.6s/10m00.0s
+
+running (00m44.0s), 036/200 VUs, 141 complete and 0 interrupted iterations
+default   [   7% ] 036/200 VUs  00m43.6s/10m00.0s
+
+running (00m45.0s), 037/200 VUs, 150 complete and 0 interrupted iterations
+default   [   7% ] 037/200 VUs  00m44.6s/10m00.0s
+
+running (00m46.0s), 038/200 VUs, 154 complete and 0 interrupted iterations
+default   [   8% ] 038/200 VUs  00m45.6s/10m00.0s
+
+running (00m47.0s), 039/200 VUs, 159 complete and 0 interrupted iterations
+default   [   8% ] 039/200 VUs  00m46.6s/10m00.0s
+
+running (00m48.0s), 039/200 VUs, 168 complete and 0 interrupted iterations
+default   [   8% ] 039/200 VUs  00m47.6s/10m00.0s
+
+running (00m49.0s), 040/200 VUs, 179 complete and 0 interrupted iterations
+default   [   8% ] 040/200 VUs  00m48.6s/10m00.0s
+
+running (00m50.0s), 041/200 VUs, 184 complete and 0 interrupted iterations
+default   [   8% ] 041/200 VUs  00m49.6s/10m00.0s
+
+running (00m51.0s), 042/200 VUs, 192 complete and 0 interrupted iterations
+default   [   8% ] 042/200 VUs  00m50.6s/10m00.0s
+
+running (00m52.0s), 043/200 VUs, 201 complete and 0 interrupted iterations
+default   [   9% ] 043/200 VUs  00m51.6s/10m00.0s
+
+running (00m53.0s), 043/200 VUs, 206 complete and 0 interrupted iterations
+default   [   9% ] 043/200 VUs  00m52.6s/10m00.0s
+
+running (00m54.0s), 044/200 VUs, 215 complete and 0 interrupted iterations
+default   [   9% ] 044/200 VUs  00m53.6s/10m00.0s
+
+running (00m55.0s), 045/200 VUs, 224 complete and 0 interrupted iterations
+default   [   9% ] 045/200 VUs  00m54.6s/10m00.0s
+
+running (00m56.0s), 046/200 VUs, 232 complete and 0 interrupted iterations
+default   [   9% ] 046/200 VUs  00m55.6s/10m00.0s
+
+running (00m57.0s), 047/200 VUs, 241 complete and 0 interrupted iterations
+default   [   9% ] 047/200 VUs  00m56.6s/10m00.0s
+
+running (00m58.0s), 048/200 VUs, 247 complete and 0 interrupted iterations
+default   [  10% ] 048/200 VUs  00m57.6s/10m00.0s
+
+running (00m59.0s), 048/200 VUs, 257 complete and 0 interrupted iterations
+default   [  10% ] 048/200 VUs  00m58.6s/10m00.0s
+
+running (01m00.0s), 049/200 VUs, 267 complete and 0 interrupted iterations
+default   [  10% ] 049/200 VUs  00m59.6s/10m00.0s
+
+running (01m01.0s), 050/200 VUs, 280 complete and 0 interrupted iterations
+default   [  10% ] 050/200 VUs  01m00.6s/10m00.0s
+
+running (01m02.0s), 050/200 VUs, 286 complete and 0 interrupted iterations
+default   [  10% ] 050/200 VUs  01m01.6s/10m00.0s
+
+running (01m03.0s), 050/200 VUs, 289 complete and 0 interrupted iterations
+default   [  10% ] 050/200 VUs  01m02.6s/10m00.0s
+
+running (01m04.0s), 050/200 VUs, 301 complete and 0 interrupted iterations
+default   [  11% ] 050/200 VUs  01m03.6s/10m00.0s
+
+running (01m05.0s), 050/200 VUs, 314 complete and 0 interrupted iterations
+default   [  11% ] 050/200 VUs  01m04.6s/10m00.0s
+
+running (01m06.0s), 050/200 VUs, 320 complete and 0 interrupted iterations
+default   [  11% ] 050/200 VUs  01m05.6s/10m00.0s
+
+running (01m07.0s), 050/200 VUs, 337 complete and 0 interrupted iterations
+default   [  11% ] 050/200 VUs  01m06.6s/10m00.0s
+
+running (01m08.0s), 050/200 VUs, 340 complete and 0 interrupted iterations
+default   [  11% ] 050/200 VUs  01m07.6s/10m00.0s
+
+running (01m09.0s), 050/200 VUs, 346 complete and 0 interrupted iterations
+default   [  11% ] 050/200 VUs  01m08.6s/10m00.0s
+
+running (01m10.0s), 050/200 VUs, 355 complete and 0 interrupted iterations
+default   [  12% ] 050/200 VUs  01m09.6s/10m00.0s
+
+running (01m11.0s), 050/200 VUs, 368 complete and 0 interrupted iterations
+default   [  12% ] 050/200 VUs  01m10.6s/10m00.0s
+
+running (01m12.0s), 050/200 VUs, 378 complete and 0 interrupted iterations
+default   [  12% ] 050/200 VUs  01m11.6s/10m00.0s
+
+running (01m13.0s), 050/200 VUs, 387 complete and 0 interrupted iterations
+default   [  12% ] 050/200 VUs  01m12.6s/10m00.0s
+
+running (01m14.0s), 050/200 VUs, 395 complete and 0 interrupted iterations
+default   [  12% ] 050/200 VUs  01m13.6s/10m00.0s
+
+running (01m15.0s), 050/200 VUs, 406 complete and 0 interrupted iterations
+default   [  12% ] 050/200 VUs  01m14.6s/10m00.0s
+
+running (01m16.0s), 050/200 VUs, 414 complete and 0 interrupted iterations
+default   [  13% ] 050/200 VUs  01m15.6s/10m00.0s
+
+running (01m17.0s), 050/200 VUs, 428 complete and 0 interrupted iterations
+default   [  13% ] 050/200 VUs  01m16.6s/10m00.0s
+
+running (01m18.0s), 050/200 VUs, 440 complete and 0 interrupted iterations
+default   [  13% ] 050/200 VUs  01m17.6s/10m00.0s
+
+running (01m19.0s), 050/200 VUs, 446 complete and 0 interrupted iterations
+default   [  13% ] 050/200 VUs  01m18.6s/10m00.0s
+
+running (01m20.0s), 050/200 VUs, 456 complete and 0 interrupted iterations
+default   [  13% ] 050/200 VUs  01m19.6s/10m00.0s
+
+running (01m21.0s), 050/200 VUs, 468 complete and 0 interrupted iterations
+default   [  13% ] 050/200 VUs  01m20.6s/10m00.0s
+
+running (01m22.0s), 050/200 VUs, 475 complete and 0 interrupted iterations
+default   [  14% ] 050/200 VUs  01m21.6s/10m00.0s
+
+running (01m23.0s), 050/200 VUs, 486 complete and 0 interrupted iterations
+default   [  14% ] 050/200 VUs  01m22.6s/10m00.0s
+
+running (01m24.0s), 050/200 VUs, 494 complete and 0 interrupted iterations
+default   [  14% ] 050/200 VUs  01m23.6s/10m00.0s
+
+running (01m25.0s), 050/200 VUs, 500 complete and 0 interrupted iterations
+default   [  14% ] 050/200 VUs  01m24.6s/10m00.0s
+
+running (01m26.0s), 050/200 VUs, 512 complete and 0 interrupted iterations
+default   [  14% ] 050/200 VUs  01m25.6s/10m00.0s
+
+running (01m27.0s), 050/200 VUs, 525 complete and 0 interrupted iterations
+default   [  14% ] 050/200 VUs  01m26.6s/10m00.0s
+
+running (01m28.0s), 050/200 VUs, 534 complete and 0 interrupted iterations
+default   [  15% ] 050/200 VUs  01m27.6s/10m00.0s
+
+running (01m29.0s), 050/200 VUs, 543 complete and 0 interrupted iterations
+default   [  15% ] 050/200 VUs  01m28.6s/10m00.0s
+
+running (01m30.0s), 050/200 VUs, 549 complete and 0 interrupted iterations
+default   [  15% ] 050/200 VUs  01m29.6s/10m00.0s
+
+running (01m31.0s), 050/200 VUs, 561 complete and 0 interrupted iterations
+default   [  15% ] 050/200 VUs  01m30.6s/10m00.0s
+
+running (01m32.0s), 050/200 VUs, 573 complete and 0 interrupted iterations
+default   [  15% ] 050/200 VUs  01m31.6s/10m00.0s
+
+running (01m33.0s), 050/200 VUs, 584 complete and 0 interrupted iterations
+default   [  15% ] 050/200 VUs  01m32.6s/10m00.0s
+
+running (01m34.0s), 050/200 VUs, 594 complete and 0 interrupted iterations
+default   [  16% ] 050/200 VUs  01m33.6s/10m00.0s
+
+running (01m35.0s), 050/200 VUs, 601 complete and 0 interrupted iterations
+default   [  16% ] 050/200 VUs  01m34.6s/10m00.0s
+
+running (01m36.0s), 050/200 VUs, 614 complete and 0 interrupted iterations
+default   [  16% ] 050/200 VUs  01m35.6s/10m00.0s
+
+running (01m37.0s), 050/200 VUs, 622 complete and 0 interrupted iterations
+default   [  16% ] 050/200 VUs  01m36.6s/10m00.0s
+
+running (01m38.0s), 050/200 VUs, 631 complete and 0 interrupted iterations
+default   [  16% ] 050/200 VUs  01m37.6s/10m00.0s
+
+running (01m39.0s), 050/200 VUs, 640 complete and 0 interrupted iterations
+default   [  16% ] 050/200 VUs  01m38.6s/10m00.0s
+
+running (01m40.0s), 050/200 VUs, 649 complete and 0 interrupted iterations
+default   [  17% ] 050/200 VUs  01m39.6s/10m00.0s
+
+running (01m41.0s), 050/200 VUs, 661 complete and 0 interrupted iterations
+default   [  17% ] 050/200 VUs  01m40.6s/10m00.0s
+
+running (01m42.0s), 050/200 VUs, 669 complete and 0 interrupted iterations
+default   [  17% ] 050/200 VUs  01m41.6s/10m00.0s
+
+running (01m43.0s), 050/200 VUs, 683 complete and 0 interrupted iterations
+default   [  17% ] 050/200 VUs  01m42.6s/10m00.0s
+
+running (01m44.0s), 050/200 VUs, 692 complete and 0 interrupted iterations
+default   [  17% ] 050/200 VUs  01m43.6s/10m00.0s
+
+running (01m45.0s), 050/200 VUs, 696 complete and 0 interrupted iterations
+default   [  17% ] 050/200 VUs  01m44.6s/10m00.0s
+
+running (01m46.0s), 050/200 VUs, 710 complete and 0 interrupted iterations
+default   [  18% ] 050/200 VUs  01m45.6s/10m00.0s
+
+running (01m47.0s), 050/200 VUs, 719 complete and 0 interrupted iterations
+default   [  18% ] 050/200 VUs  01m46.6s/10m00.0s
+
+running (01m48.0s), 050/200 VUs, 727 complete and 0 interrupted iterations
+default   [  18% ] 050/200 VUs  01m47.6s/10m00.0s
+
+running (01m49.0s), 050/200 VUs, 737 complete and 0 interrupted iterations
+default   [  18% ] 050/200 VUs  01m48.6s/10m00.0s
+
+running (01m50.0s), 050/200 VUs, 751 complete and 0 interrupted iterations
+default   [  18% ] 050/200 VUs  01m49.6s/10m00.0s
+
+running (01m51.0s), 050/200 VUs, 756 complete and 0 interrupted iterations
+default   [  18% ] 050/200 VUs  01m50.6s/10m00.0s
+
+running (01m52.0s), 050/200 VUs, 766 complete and 0 interrupted iterations
+default   [  19% ] 050/200 VUs  01m51.6s/10m00.0s
+
+running (01m53.0s), 050/200 VUs, 774 complete and 0 interrupted iterations
+default   [  19% ] 050/200 VUs  01m52.6s/10m00.0s
+
+running (01m54.0s), 050/200 VUs, 784 complete and 0 interrupted iterations
+default   [  19% ] 050/200 VUs  01m53.6s/10m00.0s
+
+running (01m55.0s), 050/200 VUs, 793 complete and 0 interrupted iterations
+default   [  19% ] 050/200 VUs  01m54.6s/10m00.0s
+
+running (01m56.0s), 050/200 VUs, 804 complete and 0 interrupted iterations
+default   [  19% ] 050/200 VUs  01m55.6s/10m00.0s
+
+running (01m57.0s), 050/200 VUs, 811 complete and 0 interrupted iterations
+default   [  19% ] 050/200 VUs  01m56.6s/10m00.0s
+
+running (01m58.0s), 050/200 VUs, 820 complete and 0 interrupted iterations
+default   [  20% ] 050/200 VUs  01m57.6s/10m00.0s
+
+running (01m59.0s), 050/200 VUs, 826 complete and 0 interrupted iterations
+default   [  20% ] 050/200 VUs  01m58.6s/10m00.0s
+
+running (02m00.0s), 050/200 VUs, 842 complete and 0 interrupted iterations
+default   [  20% ] 050/200 VUs  01m59.6s/10m00.0s
+
+running (02m01.0s), 050/200 VUs, 854 complete and 0 interrupted iterations
+default   [  20% ] 050/200 VUs  02m00.6s/10m00.0s
+
+running (02m02.0s), 050/200 VUs, 861 complete and 0 interrupted iterations
+default   [  20% ] 050/200 VUs  02m01.6s/10m00.0s
+
+running (02m03.0s), 050/200 VUs, 871 complete and 0 interrupted iterations
+default   [  20% ] 050/200 VUs  02m02.6s/10m00.0s
+
+running (02m04.0s), 050/200 VUs, 879 complete and 0 interrupted iterations
+default   [  21% ] 050/200 VUs  02m03.6s/10m00.0s
+
+running (02m05.0s), 050/200 VUs, 892 complete and 0 interrupted iterations
+default   [  21% ] 050/200 VUs  02m04.6s/10m00.0s
+
+running (02m06.0s), 050/200 VUs, 902 complete and 0 interrupted iterations
+default   [  21% ] 050/200 VUs  02m05.6s/10m00.0s
+
+running (02m07.0s), 050/200 VUs, 913 complete and 0 interrupted iterations
+default   [  21% ] 050/200 VUs  02m06.6s/10m00.0s
+
+running (02m08.0s), 050/200 VUs, 921 complete and 0 interrupted iterations
+default   [  21% ] 050/200 VUs  02m07.6s/10m00.0s
+
+running (02m09.0s), 050/200 VUs, 930 complete and 0 interrupted iterations
+default   [  21% ] 050/200 VUs  02m08.6s/10m00.0s
+
+running (02m10.0s), 050/200 VUs, 940 complete and 0 interrupted iterations
+default   [  22% ] 050/200 VUs  02m09.6s/10m00.0s
+
+running (02m11.0s), 050/200 VUs, 949 complete and 0 interrupted iterations
+default   [  22% ] 050/200 VUs  02m10.6s/10m00.0s
+
+running (02m12.0s), 050/200 VUs, 959 complete and 0 interrupted iterations
+default   [  22% ] 050/200 VUs  02m11.6s/10m00.0s
+
+running (02m13.0s), 050/200 VUs, 967 complete and 0 interrupted iterations
+default   [  22% ] 050/200 VUs  02m12.6s/10m00.0s
+
+running (02m14.0s), 050/200 VUs, 975 complete and 0 interrupted iterations
+default   [  22% ] 050/200 VUs  02m13.6s/10m00.0s
+
+running (02m15.0s), 050/200 VUs, 989 complete and 0 interrupted iterations
+default   [  22% ] 050/200 VUs  02m14.6s/10m00.0s
+
+running (02m16.0s), 050/200 VUs, 998 complete and 0 interrupted iterations
+default   [  23% ] 050/200 VUs  02m15.6s/10m00.0s
+
+running (02m17.0s), 050/200 VUs, 1005 complete and 0 interrupted iterations
+default   [  23% ] 050/200 VUs  02m16.6s/10m00.0s
+
+running (02m18.0s), 050/200 VUs, 1014 complete and 0 interrupted iterations
+default   [  23% ] 050/200 VUs  02m17.6s/10m00.0s
+
+running (02m19.0s), 050/200 VUs, 1026 complete and 0 interrupted iterations
+default   [  23% ] 050/200 VUs  02m18.6s/10m00.0s
+
+running (02m20.0s), 050/200 VUs, 1037 complete and 0 interrupted iterations
+default   [  23% ] 050/200 VUs  02m19.6s/10m00.0s
+
+running (02m21.0s), 050/200 VUs, 1045 complete and 0 interrupted iterations
+default   [  23% ] 050/200 VUs  02m20.6s/10m00.0s
+
+running (02m22.0s), 050/200 VUs, 1055 complete and 0 interrupted iterations
+default   [  24% ] 050/200 VUs  02m21.6s/10m00.0s
+
+running (02m23.0s), 050/200 VUs, 1063 complete and 0 interrupted iterations
+default   [  24% ] 050/200 VUs  02m22.6s/10m00.0s
+
+running (02m24.0s), 050/200 VUs, 1074 complete and 0 interrupted iterations
+default   [  24% ] 050/200 VUs  02m23.6s/10m00.0s
+
+running (02m25.0s), 050/200 VUs, 1087 complete and 0 interrupted iterations
+default   [  24% ] 050/200 VUs  02m24.6s/10m00.0s
+
+running (02m26.0s), 050/200 VUs, 1098 complete and 0 interrupted iterations
+default   [  24% ] 050/200 VUs  02m25.6s/10m00.0s
+
+running (02m27.0s), 050/200 VUs, 1109 complete and 0 interrupted iterations
+default   [  24% ] 050/200 VUs  02m26.6s/10m00.0s
+
+running (02m28.0s), 050/200 VUs, 1118 complete and 0 interrupted iterations
+default   [  25% ] 050/200 VUs  02m27.6s/10m00.0s
+
+running (02m29.0s), 050/200 VUs, 1127 complete and 0 interrupted iterations
+default   [  25% ] 050/200 VUs  02m28.6s/10m00.0s
+
+running (02m30.0s), 050/200 VUs, 1137 complete and 0 interrupted iterations
+default   [  25% ] 050/200 VUs  02m29.6s/10m00.0s
+
+running (02m31.0s), 050/200 VUs, 1146 complete and 0 interrupted iterations
+default   [  25% ] 050/200 VUs  02m30.6s/10m00.0s
+
+running (02m32.0s), 050/200 VUs, 1157 complete and 0 interrupted iterations
+default   [  25% ] 050/200 VUs  02m31.6s/10m00.0s
+
+running (02m33.0s), 050/200 VUs, 1163 complete and 0 interrupted iterations
+default   [  25% ] 050/200 VUs  02m32.6s/10m00.0s
+
+running (02m34.0s), 050/200 VUs, 1176 complete and 0 interrupted iterations
+default   [  26% ] 050/200 VUs  02m33.6s/10m00.0s
+
+running (02m35.0s), 050/200 VUs, 1183 complete and 0 interrupted iterations
+default   [  26% ] 050/200 VUs  02m34.6s/10m00.0s
+
+running (02m36.0s), 050/200 VUs, 1198 complete and 0 interrupted iterations
+default   [  26% ] 050/200 VUs  02m35.6s/10m00.0s
+
+running (02m37.0s), 050/200 VUs, 1204 complete and 0 interrupted iterations
+default   [  26% ] 050/200 VUs  02m36.6s/10m00.0s
+
+running (02m38.0s), 050/200 VUs, 1214 complete and 0 interrupted iterations
+default   [  26% ] 050/200 VUs  02m37.6s/10m00.0s
+
+running (02m39.0s), 050/200 VUs, 1223 complete and 0 interrupted iterations
+default   [  26% ] 050/200 VUs  02m38.6s/10m00.0s
+
+running (02m40.0s), 050/200 VUs, 1229 complete and 0 interrupted iterations
+default   [  27% ] 050/200 VUs  02m39.6s/10m00.0s
+
+running (02m41.0s), 050/200 VUs, 1239 complete and 0 interrupted iterations
+default   [  27% ] 050/200 VUs  02m40.6s/10m00.0s
+
+running (02m42.0s), 050/200 VUs, 1251 complete and 0 interrupted iterations
+default   [  27% ] 050/200 VUs  02m41.6s/10m00.0s
+
+running (02m43.0s), 050/200 VUs, 1261 complete and 0 interrupted iterations
+default   [  27% ] 050/200 VUs  02m42.6s/10m00.0s
+
+running (02m44.0s), 050/200 VUs, 1269 complete and 0 interrupted iterations
+default   [  27% ] 050/200 VUs  02m43.6s/10m00.0s
+
+running (02m45.0s), 050/200 VUs, 1279 complete and 0 interrupted iterations
+default   [  27% ] 050/200 VUs  02m44.6s/10m00.0s
+
+running (02m46.0s), 050/200 VUs, 1290 complete and 0 interrupted iterations
+default   [  28% ] 050/200 VUs  02m45.6s/10m00.0s
+
+running (02m47.0s), 050/200 VUs, 1304 complete and 0 interrupted iterations
+default   [  28% ] 050/200 VUs  02m46.6s/10m00.0s
+
+running (02m48.0s), 050/200 VUs, 1313 complete and 0 interrupted iterations
+default   [  28% ] 050/200 VUs  02m47.6s/10m00.0s
+
+running (02m49.0s), 050/200 VUs, 1316 complete and 0 interrupted iterations
+default   [  28% ] 050/200 VUs  02m48.6s/10m00.0s
+
+running (02m50.0s), 050/200 VUs, 1329 complete and 0 interrupted iterations
+default   [  28% ] 050/200 VUs  02m49.6s/10m00.0s
+
+running (02m51.0s), 050/200 VUs, 1340 complete and 0 interrupted iterations
+default   [  28% ] 050/200 VUs  02m50.6s/10m00.0s
+
+running (02m52.0s), 050/200 VUs, 1350 complete and 0 interrupted iterations
+default   [  29% ] 050/200 VUs  02m51.6s/10m00.0s
+
+running (02m53.0s), 050/200 VUs, 1357 complete and 0 interrupted iterations
+default   [  29% ] 050/200 VUs  02m52.6s/10m00.0s
+
+running (02m54.0s), 050/200 VUs, 1366 complete and 0 interrupted iterations
+default   [  29% ] 050/200 VUs  02m53.6s/10m00.0s
+
+running (02m55.0s), 050/200 VUs, 1373 complete and 0 interrupted iterations
+default   [  29% ] 050/200 VUs  02m54.6s/10m00.0s
+
+running (02m56.0s), 050/200 VUs, 1383 complete and 0 interrupted iterations
+default   [  29% ] 050/200 VUs  02m55.6s/10m00.0s
+
+running (02m57.0s), 050/200 VUs, 1395 complete and 0 interrupted iterations
+default   [  29% ] 050/200 VUs  02m56.6s/10m00.0s
+
+running (02m58.0s), 050/200 VUs, 1403 complete and 0 interrupted iterations
+default   [  30% ] 050/200 VUs  02m57.6s/10m00.0s
+
+running (02m59.0s), 050/200 VUs, 1412 complete and 0 interrupted iterations
+default   [  30% ] 050/200 VUs  02m58.6s/10m00.0s
+
+running (03m00.0s), 050/200 VUs, 1421 complete and 0 interrupted iterations
+default   [  30% ] 050/200 VUs  02m59.6s/10m00.0s
+
+running (03m01.0s), 050/200 VUs, 1426 complete and 0 interrupted iterations
+default   [  30% ] 050/200 VUs  03m00.6s/10m00.0s
+
+running (03m02.0s), 051/200 VUs, 1438 complete and 0 interrupted iterations
+default   [  30% ] 051/200 VUs  03m01.6s/10m00.0s
+
+running (03m03.0s), 052/200 VUs, 1450 complete and 0 interrupted iterations
+default   [  30% ] 052/200 VUs  03m02.6s/10m00.0s
+
+running (03m04.0s), 053/200 VUs, 1455 complete and 0 interrupted iterations
+default   [  31% ] 053/200 VUs  03m03.6s/10m00.0s
+
+running (03m05.0s), 053/200 VUs, 1466 complete and 0 interrupted iterations
+default   [  31% ] 053/200 VUs  03m04.6s/10m00.0s
+
+running (03m06.0s), 054/200 VUs, 1473 complete and 0 interrupted iterations
+default   [  31% ] 054/200 VUs  03m05.6s/10m00.0s
+
+running (03m07.0s), 055/200 VUs, 1484 complete and 0 interrupted iterations
+default   [  31% ] 055/200 VUs  03m06.6s/10m00.0s
+
+running (03m08.0s), 056/200 VUs, 1494 complete and 0 interrupted iterations
+default   [  31% ] 056/200 VUs  03m07.6s/10m00.0s
+
+running (03m09.0s), 057/200 VUs, 1503 complete and 0 interrupted iterations
+default   [  31% ] 057/200 VUs  03m08.6s/10m00.0s
+
+running (03m10.0s), 058/200 VUs, 1516 complete and 0 interrupted iterations
+default   [  32% ] 058/200 VUs  03m09.6s/10m00.0s
+
+running (03m11.0s), 058/200 VUs, 1526 complete and 0 interrupted iterations
+default   [  32% ] 058/200 VUs  03m10.6s/10m00.0s
+
+running (03m12.0s), 059/200 VUs, 1535 complete and 0 interrupted iterations
+default   [  32% ] 059/200 VUs  03m11.6s/10m00.0s
+
+running (03m13.0s), 060/200 VUs, 1545 complete and 0 interrupted iterations
+default   [  32% ] 060/200 VUs  03m12.6s/10m00.0s
+
+running (03m14.0s), 061/200 VUs, 1562 complete and 0 interrupted iterations
+default   [  32% ] 061/200 VUs  03m13.6s/10m00.0s
+
+running (03m15.0s), 062/200 VUs, 1574 complete and 0 interrupted iterations
+default   [  32% ] 062/200 VUs  03m14.6s/10m00.0s
+
+running (03m16.0s), 063/200 VUs, 1586 complete and 0 interrupted iterations
+default   [  33% ] 063/200 VUs  03m15.6s/10m00.0s
+
+running (03m17.0s), 063/200 VUs, 1596 complete and 0 interrupted iterations
+default   [  33% ] 063/200 VUs  03m16.6s/10m00.0s
+
+running (03m18.0s), 064/200 VUs, 1606 complete and 0 interrupted iterations
+default   [  33% ] 064/200 VUs  03m17.6s/10m00.0s
+
+running (03m19.0s), 065/200 VUs, 1621 complete and 0 interrupted iterations
+default   [  33% ] 065/200 VUs  03m18.6s/10m00.0s
+
+running (03m20.0s), 066/200 VUs, 1636 complete and 0 interrupted iterations
+default   [  33% ] 066/200 VUs  03m19.6s/10m00.0s
+
+running (03m21.0s), 067/200 VUs, 1647 complete and 0 interrupted iterations
+default   [  33% ] 067/200 VUs  03m20.6s/10m00.0s
+
+running (03m22.0s), 068/200 VUs, 1658 complete and 0 interrupted iterations
+default   [  34% ] 068/200 VUs  03m21.6s/10m00.0s
+
+running (03m23.0s), 068/200 VUs, 1671 complete and 0 interrupted iterations
+default   [  34% ] 068/200 VUs  03m22.6s/10m00.0s
+
+running (03m24.0s), 069/200 VUs, 1689 complete and 0 interrupted iterations
+default   [  34% ] 069/200 VUs  03m23.6s/10m00.0s
+
+running (03m25.0s), 070/200 VUs, 1703 complete and 0 interrupted iterations
+default   [  34% ] 070/200 VUs  03m24.6s/10m00.0s
+
+running (03m26.0s), 071/200 VUs, 1718 complete and 0 interrupted iterations
+default   [  34% ] 071/200 VUs  03m25.6s/10m00.0s
+
+running (03m27.0s), 072/200 VUs, 1729 complete and 0 interrupted iterations
+default   [  34% ] 072/200 VUs  03m26.6s/10m00.0s
+
+running (03m28.0s), 073/200 VUs, 1740 complete and 0 interrupted iterations
+default   [  35% ] 073/200 VUs  03m27.6s/10m00.0s
+
+running (03m29.0s), 073/200 VUs, 1760 complete and 0 interrupted iterations
+default   [  35% ] 073/200 VUs  03m28.6s/10m00.0s
+
+running (03m30.0s), 074/200 VUs, 1774 complete and 0 interrupted iterations
+default   [  35% ] 074/200 VUs  03m29.6s/10m00.0s
+
+running (03m31.0s), 075/200 VUs, 1790 complete and 0 interrupted iterations
+default   [  35% ] 075/200 VUs  03m30.6s/10m00.0s
+
+running (03m32.0s), 076/200 VUs, 1807 complete and 0 interrupted iterations
+default   [  35% ] 076/200 VUs  03m31.6s/10m00.0s
+
+running (03m33.0s), 077/200 VUs, 1820 complete and 0 interrupted iterations
+default   [  35% ] 077/200 VUs  03m32.6s/10m00.0s
+
+running (03m34.0s), 078/200 VUs, 1830 complete and 0 interrupted iterations
+default   [  36% ] 078/200 VUs  03m33.6s/10m00.0s
+
+running (03m35.0s), 078/200 VUs, 1853 complete and 0 interrupted iterations
+default   [  36% ] 078/200 VUs  03m34.6s/10m00.0s
+
+running (03m36.0s), 079/200 VUs, 1865 complete and 0 interrupted iterations
+default   [  36% ] 079/200 VUs  03m35.6s/10m00.0s
+
+running (03m37.0s), 080/200 VUs, 1879 complete and 0 interrupted iterations
+default   [  36% ] 080/200 VUs  03m36.6s/10m00.0s
+
+running (03m38.0s), 081/200 VUs, 1893 complete and 0 interrupted iterations
+default   [  36% ] 081/200 VUs  03m37.6s/10m00.0s
+
+running (03m39.0s), 082/200 VUs, 1912 complete and 0 interrupted iterations
+default   [  36% ] 082/200 VUs  03m38.6s/10m00.0s
+
+running (03m40.0s), 083/200 VUs, 1927 complete and 0 interrupted iterations
+default   [  37% ] 083/200 VUs  03m39.6s/10m00.0s
+
+running (03m41.0s), 083/200 VUs, 1944 complete and 0 interrupted iterations
+default   [  37% ] 083/200 VUs  03m40.6s/10m00.0s
+
+running (03m42.0s), 084/200 VUs, 1956 complete and 0 interrupted iterations
+default   [  37% ] 084/200 VUs  03m41.6s/10m00.0s
+
+running (03m43.0s), 085/200 VUs, 1969 complete and 0 interrupted iterations
+default   [  37% ] 085/200 VUs  03m42.6s/10m00.0s
+
+running (03m44.0s), 086/200 VUs, 1989 complete and 0 interrupted iterations
+default   [  37% ] 086/200 VUs  03m43.6s/10m00.0s
+
+running (03m45.0s), 087/200 VUs, 2005 complete and 0 interrupted iterations
+default   [  37% ] 087/200 VUs  03m44.6s/10m00.0s
+
+running (03m46.0s), 088/200 VUs, 2016 complete and 0 interrupted iterations
+default   [  38% ] 088/200 VUs  03m45.6s/10m00.0s
+
+running (03m47.0s), 088/200 VUs, 2037 complete and 0 interrupted iterations
+default   [  38% ] 088/200 VUs  03m46.6s/10m00.0s
+
+running (03m48.0s), 089/200 VUs, 2055 complete and 0 interrupted iterations
+default   [  38% ] 089/200 VUs  03m47.6s/10m00.0s
+
+running (03m49.0s), 090/200 VUs, 2072 complete and 0 interrupted iterations
+default   [  38% ] 090/200 VUs  03m48.6s/10m00.0s
+
+running (03m50.0s), 091/200 VUs, 2088 complete and 0 interrupted iterations
+default   [  38% ] 091/200 VUs  03m49.6s/10m00.0s
+
+running (03m51.0s), 092/200 VUs, 2102 complete and 0 interrupted iterations
+default   [  38% ] 092/200 VUs  03m50.6s/10m00.0s
+
+running (03m52.0s), 093/200 VUs, 2127 complete and 0 interrupted iterations
+default   [  39% ] 093/200 VUs  03m51.6s/10m00.0s
+
+running (03m53.0s), 093/200 VUs, 2142 complete and 0 interrupted iterations
+default   [  39% ] 093/200 VUs  03m52.6s/10m00.0s
+
+running (03m54.0s), 094/200 VUs, 2158 complete and 0 interrupted iterations
+default   [  39% ] 094/200 VUs  03m53.6s/10m00.0s
+
+running (03m55.0s), 095/200 VUs, 2181 complete and 0 interrupted iterations
+default   [  39% ] 095/200 VUs  03m54.6s/10m00.0s
+
+running (03m56.0s), 096/200 VUs, 2198 complete and 0 interrupted iterations
+default   [  39% ] 096/200 VUs  03m55.6s/10m00.0s
+
+running (03m57.0s), 097/200 VUs, 2216 complete and 0 interrupted iterations
+default   [  39% ] 097/200 VUs  03m56.6s/10m00.0s
+
+running (03m58.0s), 098/200 VUs, 2239 complete and 0 interrupted iterations
+default   [  40% ] 098/200 VUs  03m57.6s/10m00.0s
+
+running (03m59.0s), 098/200 VUs, 2249 complete and 0 interrupted iterations
+default   [  40% ] 098/200 VUs  03m58.6s/10m00.0s
+
+running (04m00.0s), 099/200 VUs, 2271 complete and 0 interrupted iterations
+default   [  40% ] 099/200 VUs  03m59.6s/10m00.0s
+
+running (04m01.0s), 100/200 VUs, 2288 complete and 0 interrupted iterations
+default   [  40% ] 100/200 VUs  04m00.6s/10m00.0s
+
+running (04m02.0s), 100/200 VUs, 2301 complete and 0 interrupted iterations
+default   [  40% ] 100/200 VUs  04m01.6s/10m00.0s
+
+running (04m03.0s), 100/200 VUs, 2323 complete and 0 interrupted iterations
+default   [  40% ] 100/200 VUs  04m02.6s/10m00.0s
+
+running (04m04.0s), 100/200 VUs, 2347 complete and 0 interrupted iterations
+default   [  41% ] 100/200 VUs  04m03.6s/10m00.0s
+
+running (04m05.0s), 100/200 VUs, 2358 complete and 0 interrupted iterations
+default   [  41% ] 100/200 VUs  04m04.6s/10m00.0s
+
+running (04m06.0s), 100/200 VUs, 2380 complete and 0 interrupted iterations
+default   [  41% ] 100/200 VUs  04m05.6s/10m00.0s
+
+running (04m07.0s), 100/200 VUs, 2397 complete and 0 interrupted iterations
+default   [  41% ] 100/200 VUs  04m06.6s/10m00.0s
+
+running (04m08.0s), 100/200 VUs, 2424 complete and 0 interrupted iterations
+default   [  41% ] 100/200 VUs  04m07.6s/10m00.0s
+
+running (04m09.0s), 100/200 VUs, 2439 complete and 0 interrupted iterations
+default   [  41% ] 100/200 VUs  04m08.6s/10m00.0s
+
+running (04m10.0s), 100/200 VUs, 2456 complete and 0 interrupted iterations
+default   [  42% ] 100/200 VUs  04m09.6s/10m00.0s
+
+running (04m11.0s), 100/200 VUs, 2472 complete and 0 interrupted iterations
+default   [  42% ] 100/200 VUs  04m10.6s/10m00.0s
+
+running (04m12.0s), 100/200 VUs, 2493 complete and 0 interrupted iterations
+default   [  42% ] 100/200 VUs  04m11.6s/10m00.0s
+
+running (04m13.0s), 100/200 VUs, 2509 complete and 0 interrupted iterations
+default   [  42% ] 100/200 VUs  04m12.6s/10m00.0s
+
+running (04m14.0s), 100/200 VUs, 2536 complete and 0 interrupted iterations
+default   [  42% ] 100/200 VUs  04m13.6s/10m00.0s
+
+running (04m15.0s), 100/200 VUs, 2556 complete and 0 interrupted iterations
+default   [  42% ] 100/200 VUs  04m14.6s/10m00.0s
+
+running (04m16.0s), 100/200 VUs, 2574 complete and 0 interrupted iterations
+default   [  43% ] 100/200 VUs  04m15.6s/10m00.0s
+
+running (04m17.0s), 100/200 VUs, 2591 complete and 0 interrupted iterations
+default   [  43% ] 100/200 VUs  04m16.6s/10m00.0s
+
+running (04m18.0s), 100/200 VUs, 2610 complete and 0 interrupted iterations
+default   [  43% ] 100/200 VUs  04m17.6s/10m00.0s
+
+running (04m19.0s), 100/200 VUs, 2628 complete and 0 interrupted iterations
+default   [  43% ] 100/200 VUs  04m18.6s/10m00.0s
+
+running (04m20.0s), 100/200 VUs, 2647 complete and 0 interrupted iterations
+default   [  43% ] 100/200 VUs  04m19.6s/10m00.0s
+
+running (04m21.0s), 100/200 VUs, 2668 complete and 0 interrupted iterations
+default   [  43% ] 100/200 VUs  04m20.6s/10m00.0s
+
+running (04m22.0s), 100/200 VUs, 2690 complete and 0 interrupted iterations
+default   [  44% ] 100/200 VUs  04m21.6s/10m00.0s
+
+running (04m23.0s), 100/200 VUs, 2704 complete and 0 interrupted iterations
+default   [  44% ] 100/200 VUs  04m22.6s/10m00.0s
+
+running (04m24.0s), 100/200 VUs, 2724 complete and 0 interrupted iterations
+default   [  44% ] 100/200 VUs  04m23.6s/10m00.0s
+
+running (04m25.0s), 100/200 VUs, 2741 complete and 0 interrupted iterations
+default   [  44% ] 100/200 VUs  04m24.6s/10m00.0s
+
+running (04m26.0s), 100/200 VUs, 2757 complete and 0 interrupted iterations
+default   [  44% ] 100/200 VUs  04m25.6s/10m00.0s
+
+running (04m27.0s), 100/200 VUs, 2780 complete and 0 interrupted iterations
+default   [  44% ] 100/200 VUs  04m26.6s/10m00.0s
+
+running (04m28.0s), 100/200 VUs, 2804 complete and 0 interrupted iterations
+default   [  45% ] 100/200 VUs  04m27.6s/10m00.0s
+
+running (04m29.0s), 100/200 VUs, 2819 complete and 0 interrupted iterations
+default   [  45% ] 100/200 VUs  04m28.6s/10m00.0s
+
+running (04m30.0s), 100/200 VUs, 2843 complete and 0 interrupted iterations
+default   [  45% ] 100/200 VUs  04m29.6s/10m00.0s
+
+running (04m31.0s), 100/200 VUs, 2861 complete and 0 interrupted iterations
+default   [  45% ] 100/200 VUs  04m30.6s/10m00.0s
+
+running (04m32.0s), 100/200 VUs, 2878 complete and 0 interrupted iterations
+default   [  45% ] 100/200 VUs  04m31.6s/10m00.0s
+
+running (04m33.0s), 100/200 VUs, 2899 complete and 0 interrupted iterations
+default   [  45% ] 100/200 VUs  04m32.6s/10m00.0s
+
+running (04m34.0s), 100/200 VUs, 2916 complete and 0 interrupted iterations
+default   [  46% ] 100/200 VUs  04m33.6s/10m00.0s
+
+running (04m35.0s), 100/200 VUs, 2934 complete and 0 interrupted iterations
+default   [  46% ] 100/200 VUs  04m34.6s/10m00.0s
+
+running (04m36.0s), 100/200 VUs, 2961 complete and 0 interrupted iterations
+default   [  46% ] 100/200 VUs  04m35.6s/10m00.0s
+
+running (04m37.0s), 100/200 VUs, 2977 complete and 0 interrupted iterations
+default   [  46% ] 100/200 VUs  04m36.6s/10m00.0s
+
+running (04m38.0s), 100/200 VUs, 2990 complete and 0 interrupted iterations
+default   [  46% ] 100/200 VUs  04m37.6s/10m00.0s
+
+running (04m39.0s), 100/200 VUs, 3019 complete and 0 interrupted iterations
+default   [  46% ] 100/200 VUs  04m38.6s/10m00.0s
+
+running (04m40.0s), 100/200 VUs, 3043 complete and 0 interrupted iterations
+default   [  47% ] 100/200 VUs  04m39.6s/10m00.0s
+
+running (04m41.0s), 100/200 VUs, 3059 complete and 0 interrupted iterations
+default   [  47% ] 100/200 VUs  04m40.6s/10m00.0s
+
+running (04m42.0s), 100/200 VUs, 3083 complete and 0 interrupted iterations
+default   [  47% ] 100/200 VUs  04m41.6s/10m00.0s
+
+running (04m43.0s), 100/200 VUs, 3103 complete and 0 interrupted iterations
+default   [  47% ] 100/200 VUs  04m42.6s/10m00.0s
+
+running (04m44.0s), 100/200 VUs, 3114 complete and 0 interrupted iterations
+default   [  47% ] 100/200 VUs  04m43.6s/10m00.0s
+
+running (04m45.0s), 100/200 VUs, 3126 complete and 0 interrupted iterations
+default   [  47% ] 100/200 VUs  04m44.6s/10m00.0s
+
+running (04m46.0s), 100/200 VUs, 3146 complete and 0 interrupted iterations
+default   [  48% ] 100/200 VUs  04m45.6s/10m00.0s
+
+running (04m47.0s), 100/200 VUs, 3170 complete and 0 interrupted iterations
+default   [  48% ] 100/200 VUs  04m46.6s/10m00.0s
+
+running (04m48.0s), 100/200 VUs, 3197 complete and 0 interrupted iterations
+default   [  48% ] 100/200 VUs  04m47.6s/10m00.0s
+
+running (04m49.0s), 100/200 VUs, 3212 complete and 0 interrupted iterations
+default   [  48% ] 100/200 VUs  04m48.6s/10m00.0s
+
+running (04m50.0s), 100/200 VUs, 3232 complete and 0 interrupted iterations
+default   [  48% ] 100/200 VUs  04m49.6s/10m00.0s
+
+running (04m51.0s), 100/200 VUs, 3248 complete and 0 interrupted iterations
+default   [  48% ] 100/200 VUs  04m50.6s/10m00.0s
+
+running (04m52.0s), 100/200 VUs, 3277 complete and 0 interrupted iterations
+default   [  49% ] 100/200 VUs  04m51.6s/10m00.0s
+
+running (04m53.0s), 100/200 VUs, 3294 complete and 0 interrupted iterations
+default   [  49% ] 100/200 VUs  04m52.6s/10m00.0s
+
+running (04m54.0s), 100/200 VUs, 3319 complete and 0 interrupted iterations
+default   [  49% ] 100/200 VUs  04m53.6s/10m00.0s
+
+running (04m55.0s), 100/200 VUs, 3330 complete and 0 interrupted iterations
+default   [  49% ] 100/200 VUs  04m54.6s/10m00.0s
+
+running (04m56.0s), 100/200 VUs, 3351 complete and 0 interrupted iterations
+default   [  49% ] 100/200 VUs  04m55.6s/10m00.0s
+
+running (04m57.0s), 100/200 VUs, 3372 complete and 0 interrupted iterations
+default   [  49% ] 100/200 VUs  04m56.6s/10m00.0s
+
+running (04m58.0s), 100/200 VUs, 3391 complete and 0 interrupted iterations
+default   [  50% ] 100/200 VUs  04m57.6s/10m00.0s
+
+running (04m59.0s), 100/200 VUs, 3410 complete and 0 interrupted iterations
+default   [  50% ] 100/200 VUs  04m58.6s/10m00.0s
+
+running (05m00.0s), 100/200 VUs, 3430 complete and 0 interrupted iterations
+default   [  50% ] 100/200 VUs  04m59.6s/10m00.0s
+
+running (05m01.0s), 100/200 VUs, 3451 complete and 0 interrupted iterations
+default   [  50% ] 100/200 VUs  05m00.6s/10m00.0s
+
+running (05m02.0s), 100/200 VUs, 3469 complete and 0 interrupted iterations
+default   [  50% ] 100/200 VUs  05m01.6s/10m00.0s
+
+running (05m03.0s), 100/200 VUs, 3487 complete and 0 interrupted iterations
+default   [  50% ] 100/200 VUs  05m02.6s/10m00.0s
+
+running (05m04.0s), 100/200 VUs, 3507 complete and 0 interrupted iterations
+default   [  51% ] 100/200 VUs  05m03.6s/10m00.0s
+
+running (05m05.0s), 100/200 VUs, 3528 complete and 0 interrupted iterations
+default   [  51% ] 100/200 VUs  05m04.6s/10m00.0s
+
+running (05m06.0s), 100/200 VUs, 3543 complete and 0 interrupted iterations
+default   [  51% ] 100/200 VUs  05m05.6s/10m00.0s
+
+running (05m07.0s), 100/200 VUs, 3567 complete and 0 interrupted iterations
+default   [  51% ] 100/200 VUs  05m06.6s/10m00.0s
+
+running (05m08.0s), 100/200 VUs, 3585 complete and 0 interrupted iterations
+default   [  51% ] 100/200 VUs  05m07.6s/10m00.0s
+
+running (05m09.0s), 100/200 VUs, 3609 complete and 0 interrupted iterations
+default   [  51% ] 100/200 VUs  05m08.6s/10m00.0s
+
+running (05m10.0s), 100/200 VUs, 3629 complete and 0 interrupted iterations
+default   [  52% ] 100/200 VUs  05m09.6s/10m00.0s
+
+running (05m11.0s), 100/200 VUs, 3647 complete and 0 interrupted iterations
+default   [  52% ] 100/200 VUs  05m10.6s/10m00.0s
+
+running (05m12.0s), 100/200 VUs, 3665 complete and 0 interrupted iterations
+default   [  52% ] 100/200 VUs  05m11.6s/10m00.0s
+
+running (05m13.0s), 100/200 VUs, 3692 complete and 0 interrupted iterations
+default   [  52% ] 100/200 VUs  05m12.6s/10m00.0s
+
+running (05m14.0s), 100/200 VUs, 3711 complete and 0 interrupted iterations
+default   [  52% ] 100/200 VUs  05m13.6s/10m00.0s
+
+running (05m15.0s), 100/200 VUs, 3732 complete and 0 interrupted iterations
+default   [  52% ] 100/200 VUs  05m14.6s/10m00.0s
+
+running (05m16.0s), 100/200 VUs, 3744 complete and 0 interrupted iterations
+default   [  53% ] 100/200 VUs  05m15.6s/10m00.0s
+
+running (05m17.0s), 100/200 VUs, 3760 complete and 0 interrupted iterations
+default   [  53% ] 100/200 VUs  05m16.6s/10m00.0s
+
+running (05m18.0s), 100/200 VUs, 3783 complete and 0 interrupted iterations
+default   [  53% ] 100/200 VUs  05m17.6s/10m00.0s
+
+running (05m19.0s), 100/200 VUs, 3809 complete and 0 interrupted iterations
+default   [  53% ] 100/200 VUs  05m18.6s/10m00.0s
+
+running (05m20.0s), 100/200 VUs, 3826 complete and 0 interrupted iterations
+default   [  53% ] 100/200 VUs  05m19.6s/10m00.0s
+
+running (05m21.0s), 100/200 VUs, 3844 complete and 0 interrupted iterations
+default   [  53% ] 100/200 VUs  05m20.6s/10m00.0s
+
+running (05m22.0s), 100/200 VUs, 3864 complete and 0 interrupted iterations
+default   [  54% ] 100/200 VUs  05m21.6s/10m00.0s
+
+running (05m23.0s), 100/200 VUs, 3883 complete and 0 interrupted iterations
+default   [  54% ] 100/200 VUs  05m22.6s/10m00.0s
+
+running (05m24.0s), 100/200 VUs, 3907 complete and 0 interrupted iterations
+default   [  54% ] 100/200 VUs  05m23.6s/10m00.0s
+
+running (05m25.0s), 100/200 VUs, 3922 complete and 0 interrupted iterations
+default   [  54% ] 100/200 VUs  05m24.6s/10m00.0s
+
+running (05m26.0s), 100/200 VUs, 3943 complete and 0 interrupted iterations
+default   [  54% ] 100/200 VUs  05m25.6s/10m00.0s
+
+running (05m27.0s), 100/200 VUs, 3968 complete and 0 interrupted iterations
+default   [  54% ] 100/200 VUs  05m26.6s/10m00.0s
+
+running (05m28.0s), 100/200 VUs, 3989 complete and 0 interrupted iterations
+default   [  55% ] 100/200 VUs  05m27.6s/10m00.0s
+
+running (05m29.0s), 100/200 VUs, 4009 complete and 0 interrupted iterations
+default   [  55% ] 100/200 VUs  05m28.6s/10m00.0s
+
+running (05m30.0s), 100/200 VUs, 4027 complete and 0 interrupted iterations
+default   [  55% ] 100/200 VUs  05m29.6s/10m00.0s
+
+running (05m31.0s), 100/200 VUs, 4048 complete and 0 interrupted iterations
+default   [  55% ] 100/200 VUs  05m30.6s/10m00.0s
+
+running (05m32.0s), 100/200 VUs, 4057 complete and 0 interrupted iterations
+default   [  55% ] 100/200 VUs  05m31.6s/10m00.0s
+
+running (05m33.0s), 100/200 VUs, 4078 complete and 0 interrupted iterations
+default   [  55% ] 100/200 VUs  05m32.6s/10m00.0s
+
+running (05m34.0s), 100/200 VUs, 4106 complete and 0 interrupted iterations
+default   [  56% ] 100/200 VUs  05m33.6s/10m00.0s
+
+running (05m35.0s), 100/200 VUs, 4127 complete and 0 interrupted iterations
+default   [  56% ] 100/200 VUs  05m34.6s/10m00.0s
+
+running (05m36.0s), 100/200 VUs, 4145 complete and 0 interrupted iterations
+default   [  56% ] 100/200 VUs  05m35.6s/10m00.0s
+
+running (05m37.0s), 100/200 VUs, 4158 complete and 0 interrupted iterations
+default   [  56% ] 100/200 VUs  05m36.6s/10m00.0s
+
+running (05m38.0s), 100/200 VUs, 4178 complete and 0 interrupted iterations
+default   [  56% ] 100/200 VUs  05m37.6s/10m00.0s
+
+running (05m39.0s), 100/200 VUs, 4197 complete and 0 interrupted iterations
+default   [  56% ] 100/200 VUs  05m38.6s/10m00.0s
+
+running (05m40.0s), 100/200 VUs, 4217 complete and 0 interrupted iterations
+default   [  57% ] 100/200 VUs  05m39.6s/10m00.0s
+
+running (05m41.0s), 100/200 VUs, 4239 complete and 0 interrupted iterations
+default   [  57% ] 100/200 VUs  05m40.6s/10m00.0s
+
+running (05m42.0s), 100/200 VUs, 4258 complete and 0 interrupted iterations
+default   [  57% ] 100/200 VUs  05m41.6s/10m00.0s
+
+running (05m43.0s), 100/200 VUs, 4274 complete and 0 interrupted iterations
+default   [  57% ] 100/200 VUs  05m42.6s/10m00.0s
+
+running (05m44.0s), 100/200 VUs, 4296 complete and 0 interrupted iterations
+default   [  57% ] 100/200 VUs  05m43.6s/10m00.0s
+
+running (05m45.0s), 100/200 VUs, 4321 complete and 0 interrupted iterations
+default   [  57% ] 100/200 VUs  05m44.6s/10m00.0s
+
+running (05m46.0s), 100/200 VUs, 4337 complete and 0 interrupted iterations
+default   [  58% ] 100/200 VUs  05m45.6s/10m00.0s
+
+running (05m47.0s), 100/200 VUs, 4356 complete and 0 interrupted iterations
+default   [  58% ] 100/200 VUs  05m46.6s/10m00.0s
+
+running (05m48.0s), 100/200 VUs, 4371 complete and 0 interrupted iterations
+default   [  58% ] 100/200 VUs  05m47.6s/10m00.0s
+
+running (05m49.0s), 100/200 VUs, 4393 complete and 0 interrupted iterations
+default   [  58% ] 100/200 VUs  05m48.6s/10m00.0s
+
+running (05m50.0s), 100/200 VUs, 4420 complete and 0 interrupted iterations
+default   [  58% ] 100/200 VUs  05m49.6s/10m00.0s
+
+running (05m51.0s), 100/200 VUs, 4433 complete and 0 interrupted iterations
+default   [  58% ] 100/200 VUs  05m50.6s/10m00.0s
+
+running (05m52.0s), 100/200 VUs, 4454 complete and 0 interrupted iterations
+default   [  59% ] 100/200 VUs  05m51.6s/10m00.0s
+
+running (05m53.0s), 100/200 VUs, 4475 complete and 0 interrupted iterations
+default   [  59% ] 100/200 VUs  05m52.6s/10m00.0s
+
+running (05m54.0s), 100/200 VUs, 4492 complete and 0 interrupted iterations
+default   [  59% ] 100/200 VUs  05m53.6s/10m00.0s
+
+running (05m55.0s), 100/200 VUs, 4508 complete and 0 interrupted iterations
+default   [  59% ] 100/200 VUs  05m54.6s/10m00.0s
+
+running (05m56.0s), 100/200 VUs, 4523 complete and 0 interrupted iterations
+default   [  59% ] 100/200 VUs  05m55.6s/10m00.0s
+
+running (05m57.0s), 100/200 VUs, 4546 complete and 0 interrupted iterations
+default   [  59% ] 100/200 VUs  05m56.6s/10m00.0s
+
+running (05m58.0s), 100/200 VUs, 4561 complete and 0 interrupted iterations
+default   [  60% ] 100/200 VUs  05m57.6s/10m00.0s
+
+running (05m59.0s), 100/200 VUs, 4587 complete and 0 interrupted iterations
+default   [  60% ] 100/200 VUs  05m58.6s/10m00.0s
+
+running (06m00.0s), 100/200 VUs, 4606 complete and 0 interrupted iterations
+default   [  60% ] 100/200 VUs  05m59.6s/10m00.0s
+
+running (06m01.0s), 101/200 VUs, 4626 complete and 0 interrupted iterations
+default   [  60% ] 101/200 VUs  06m00.6s/10m00.0s
+
+running (06m02.0s), 102/200 VUs, 4643 complete and 0 interrupted iterations
+default   [  60% ] 102/200 VUs  06m01.6s/10m00.0s
+
+running (06m03.0s), 104/200 VUs, 4665 complete and 0 interrupted iterations
+default   [  60% ] 104/200 VUs  06m02.6s/10m00.0s
+
+running (06m04.0s), 106/200 VUs, 4679 complete and 0 interrupted iterations
+default   [  61% ] 106/200 VUs  06m03.6s/10m00.0s
+
+running (06m05.0s), 107/200 VUs, 4701 complete and 0 interrupted iterations
+default   [  61% ] 107/200 VUs  06m04.6s/10m00.0s
+
+running (06m06.0s), 109/200 VUs, 4729 complete and 0 interrupted iterations
+default   [  61% ] 109/200 VUs  06m05.6s/10m00.0s
+
+running (06m07.0s), 111/200 VUs, 4744 complete and 0 interrupted iterations
+default   [  61% ] 111/200 VUs  06m06.6s/10m00.0s
+
+running (06m08.0s), 112/200 VUs, 4761 complete and 0 interrupted iterations
+default   [  61% ] 112/200 VUs  06m07.6s/10m00.0s
+
+running (06m09.0s), 114/200 VUs, 4783 complete and 0 interrupted iterations
+default   [  61% ] 114/200 VUs  06m08.6s/10m00.0s
+
+running (06m10.0s), 116/200 VUs, 4804 complete and 0 interrupted iterations
+default   [  62% ] 116/200 VUs  06m09.6s/10m00.0s
+
+running (06m11.0s), 117/200 VUs, 4830 complete and 0 interrupted iterations
+default   [  62% ] 117/200 VUs  06m10.6s/10m00.0s
+
+running (06m12.0s), 119/200 VUs, 4852 complete and 0 interrupted iterations
+default   [  62% ] 119/200 VUs  06m11.6s/10m00.0s
+
+running (06m13.0s), 121/200 VUs, 4884 complete and 0 interrupted iterations
+default   [  62% ] 121/200 VUs  06m12.6s/10m00.0s
+
+running (06m14.0s), 122/200 VUs, 4898 complete and 0 interrupted iterations
+default   [  62% ] 122/200 VUs  06m13.6s/10m00.0s
+
+running (06m15.0s), 124/200 VUs, 4920 complete and 0 interrupted iterations
+default   [  62% ] 124/200 VUs  06m14.6s/10m00.0s
+
+running (06m16.0s), 126/200 VUs, 4941 complete and 0 interrupted iterations
+default   [  63% ] 126/200 VUs  06m15.6s/10m00.0s
+
+running (06m17.0s), 127/200 VUs, 4967 complete and 0 interrupted iterations
+default   [  63% ] 127/200 VUs  06m16.6s/10m00.0s
+
+running (06m18.0s), 129/200 VUs, 4990 complete and 0 interrupted iterations
+default   [  63% ] 129/200 VUs  06m17.6s/10m00.0s
+
+running (06m19.0s), 131/200 VUs, 5014 complete and 0 interrupted iterations
+default   [  63% ] 131/200 VUs  06m18.6s/10m00.0s
+
+running (06m20.0s), 132/200 VUs, 5035 complete and 0 interrupted iterations
+default   [  63% ] 132/200 VUs  06m19.6s/10m00.0s
+
+running (06m21.0s), 134/200 VUs, 5054 complete and 0 interrupted iterations
+default   [  63% ] 134/200 VUs  06m20.6s/10m00.0s
+
+running (06m22.0s), 136/200 VUs, 5079 complete and 0 interrupted iterations
+default   [  64% ] 136/200 VUs  06m21.6s/10m00.0s
+
+running (06m23.0s), 137/200 VUs, 5111 complete and 0 interrupted iterations
+default   [  64% ] 137/200 VUs  06m22.6s/10m00.0s
+
+running (06m24.0s), 139/200 VUs, 5131 complete and 0 interrupted iterations
+default   [  64% ] 139/200 VUs  06m23.6s/10m00.0s
+
+running (06m25.0s), 141/200 VUs, 5155 complete and 0 interrupted iterations
+default   [  64% ] 141/200 VUs  06m24.6s/10m00.0s
+
+running (06m26.0s), 142/200 VUs, 5178 complete and 0 interrupted iterations
+default   [  64% ] 142/200 VUs  06m25.6s/10m00.0s
+
+running (06m27.0s), 144/200 VUs, 5203 complete and 0 interrupted iterations
+default   [  64% ] 144/200 VUs  06m26.6s/10m00.0s
+
+running (06m28.0s), 146/200 VUs, 5227 complete and 0 interrupted iterations
+default   [  65% ] 146/200 VUs  06m27.6s/10m00.0s
+
+running (06m29.0s), 147/200 VUs, 5255 complete and 0 interrupted iterations
+default   [  65% ] 147/200 VUs  06m28.6s/10m00.0s
+
+running (06m30.0s), 149/200 VUs, 5283 complete and 0 interrupted iterations
+default   [  65% ] 149/200 VUs  06m29.6s/10m00.0s
+
+running (06m31.0s), 151/200 VUs, 5315 complete and 0 interrupted iterations
+default   [  65% ] 151/200 VUs  06m30.6s/10m00.0s
+
+running (06m32.0s), 152/200 VUs, 5344 complete and 0 interrupted iterations
+default   [  65% ] 152/200 VUs  06m31.6s/10m00.0s
+
+running (06m33.0s), 154/200 VUs, 5367 complete and 0 interrupted iterations
+default   [  65% ] 154/200 VUs  06m32.6s/10m00.0s
+
+running (06m34.0s), 156/200 VUs, 5391 complete and 0 interrupted iterations
+default   [  66% ] 156/200 VUs  06m33.6s/10m00.0s
+
+running (06m35.0s), 157/200 VUs, 5416 complete and 0 interrupted iterations
+default   [  66% ] 157/200 VUs  06m34.6s/10m00.0s
+
+running (06m36.0s), 159/200 VUs, 5450 complete and 0 interrupted iterations
+default   [  66% ] 159/200 VUs  06m35.6s/10m00.0s
+
+running (06m37.0s), 161/200 VUs, 5484 complete and 0 interrupted iterations
+default   [  66% ] 161/200 VUs  06m36.6s/10m00.0s
+
+running (06m38.0s), 162/200 VUs, 5505 complete and 0 interrupted iterations
+default   [  66% ] 162/200 VUs  06m37.6s/10m00.0s
+
+running (06m39.0s), 164/200 VUs, 5525 complete and 0 interrupted iterations
+default   [  66% ] 164/200 VUs  06m38.6s/10m00.0s
+
+running (06m40.0s), 166/200 VUs, 5561 complete and 0 interrupted iterations
+default   [  67% ] 166/200 VUs  06m39.6s/10m00.0s
+
+running (06m41.0s), 167/200 VUs, 5573 complete and 0 interrupted iterations
+default   [  67% ] 167/200 VUs  06m40.6s/10m00.0s
+
+running (06m42.0s), 169/200 VUs, 5602 complete and 0 interrupted iterations
+default   [  67% ] 169/200 VUs  06m41.6s/10m00.0s
+
+running (06m43.0s), 171/200 VUs, 5625 complete and 0 interrupted iterations
+default   [  67% ] 171/200 VUs  06m42.6s/10m00.0s
+
+running (06m44.0s), 172/200 VUs, 5647 complete and 0 interrupted iterations
+default   [  67% ] 172/200 VUs  06m43.6s/10m00.0s
+
+running (06m45.0s), 174/200 VUs, 5664 complete and 0 interrupted iterations
+default   [  67% ] 174/200 VUs  06m44.6s/10m00.0s
+
+running (06m46.0s), 176/200 VUs, 5669 complete and 0 interrupted iterations
+default   [  68% ] 176/200 VUs  06m45.6s/10m00.0s
+
+running (06m47.0s), 177/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  68% ] 177/200 VUs  06m46.6s/10m00.0s
+
+running (06m48.0s), 179/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  68% ] 179/200 VUs  06m47.6s/10m00.0s
+
+running (06m49.0s), 181/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  68% ] 181/200 VUs  06m48.6s/10m00.0s
+
+running (06m50.0s), 182/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  68% ] 182/200 VUs  06m49.6s/10m00.0s
+
+running (06m51.0s), 184/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  68% ] 184/200 VUs  06m50.6s/10m00.0s
+
+running (06m52.0s), 186/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  69% ] 186/200 VUs  06m51.6s/10m00.0s
+
+running (06m53.0s), 187/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  69% ] 187/200 VUs  06m52.6s/10m00.0s
+
+running (06m54.0s), 189/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  69% ] 189/200 VUs  06m53.6s/10m00.0s
+
+running (06m55.0s), 191/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  69% ] 191/200 VUs  06m54.6s/10m00.0s
+
+running (06m56.0s), 192/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  69% ] 192/200 VUs  06m55.6s/10m00.0s
+
+running (06m57.0s), 194/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  69% ] 194/200 VUs  06m56.6s/10m00.0s
+
+running (06m58.0s), 196/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  70% ] 196/200 VUs  06m57.6s/10m00.0s
+
+running (06m59.0s), 197/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  70% ] 197/200 VUs  06m58.6s/10m00.0s
+
+running (07m00.0s), 199/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  70% ] 199/200 VUs  06m59.6s/10m00.0s
+
+running (07m01.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  70% ] 200/200 VUs  07m00.6s/10m00.0s
+
+running (07m02.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  70% ] 200/200 VUs  07m01.6s/10m00.0s
+
+running (07m03.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  70% ] 200/200 VUs  07m02.6s/10m00.0s
+
+running (07m04.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  71% ] 200/200 VUs  07m03.6s/10m00.0s
+
+running (07m05.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  71% ] 200/200 VUs  07m04.6s/10m00.0s
+
+running (07m06.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  71% ] 200/200 VUs  07m05.6s/10m00.0s
+
+running (07m07.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  71% ] 200/200 VUs  07m06.6s/10m00.0s
+
+running (07m08.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  71% ] 200/200 VUs  07m07.6s/10m00.0s
+
+running (07m09.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  71% ] 200/200 VUs  07m08.6s/10m00.0s
+
+running (07m10.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  72% ] 200/200 VUs  07m09.6s/10m00.0s
+
+running (07m11.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  72% ] 200/200 VUs  07m10.6s/10m00.0s
+
+running (07m12.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  72% ] 200/200 VUs  07m11.6s/10m00.0s
+
+running (07m13.0s), 200/200 VUs, 5671 complete and 0 interrupted iterations
+default   [  72% ] 200/200 VUs  07m12.6s/10m00.0s
+
+running (07m14.0s), 200/200 VUs, 5676 complete and 0 interrupted iterations
+default   [  72% ] 200/200 VUs  07m13.6s/10m00.0s
+
+running (07m15.0s), 200/200 VUs, 5676 complete and 0 interrupted iterations
+default   [  72% ] 200/200 VUs  07m14.6s/10m00.0s
+
+running (07m16.0s), 200/200 VUs, 5677 complete and 0 interrupted iterations
+default   [  73% ] 200/200 VUs  07m15.6s/10m00.0s
+
+running (07m17.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  73% ] 200/200 VUs  07m16.6s/10m00.0s
+
+running (07m18.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  73% ] 200/200 VUs  07m17.6s/10m00.0s
+
+running (07m19.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  73% ] 200/200 VUs  07m18.6s/10m00.0s
+
+running (07m20.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  73% ] 200/200 VUs  07m19.6s/10m00.0s
+
+running (07m21.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  73% ] 200/200 VUs  07m20.6s/10m00.0s
+
+running (07m22.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  74% ] 200/200 VUs  07m21.6s/10m00.0s
+
+running (07m23.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  74% ] 200/200 VUs  07m22.6s/10m00.0s
+
+running (07m24.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  74% ] 200/200 VUs  07m23.6s/10m00.0s
+
+running (07m25.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  74% ] 200/200 VUs  07m24.6s/10m00.0s
+
+running (07m26.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  74% ] 200/200 VUs  07m25.6s/10m00.0s
+
+running (07m27.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  74% ] 200/200 VUs  07m26.6s/10m00.0s
+
+running (07m28.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  75% ] 200/200 VUs  07m27.6s/10m00.0s
+
+running (07m29.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  75% ] 200/200 VUs  07m28.6s/10m00.0s
+
+running (07m30.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  75% ] 200/200 VUs  07m29.6s/10m00.0s
+
+running (07m31.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  75% ] 200/200 VUs  07m30.6s/10m00.0s
+
+running (07m32.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  75% ] 200/200 VUs  07m31.6s/10m00.0s
+
+running (07m33.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  75% ] 200/200 VUs  07m32.6s/10m00.0s
+
+running (07m34.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  76% ] 200/200 VUs  07m33.6s/10m00.0s
+
+running (07m35.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  76% ] 200/200 VUs  07m34.6s/10m00.0s
+
+running (07m36.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  76% ] 200/200 VUs  07m35.6s/10m00.0s
+
+running (07m37.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  76% ] 200/200 VUs  07m36.6s/10m00.0s
+
+running (07m38.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  76% ] 200/200 VUs  07m37.6s/10m00.0s
+
+running (07m39.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  76% ] 200/200 VUs  07m38.6s/10m00.0s
+
+running (07m40.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  77% ] 200/200 VUs  07m39.6s/10m00.0s
+
+running (07m41.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  77% ] 200/200 VUs  07m40.6s/10m00.0s
+
+running (07m42.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  77% ] 200/200 VUs  07m41.6s/10m00.0s
+
+running (07m43.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  77% ] 200/200 VUs  07m42.6s/10m00.0s
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/19\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/34\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=mens-clothing\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/bluetooth-speaker-pro-edition-7\": request timeout"
+time="2026-12-10T06:18:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/sandisk-ssd-plus-1tb-internal-ssd-sata-iii-6-gbs\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=shirt\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pearl-strand-necklace-edition-10\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cargo-utility-pants-edition-3\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/bamboo-hair-brush-edition-10\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=home-decor\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silk-blend-camisole-edition-3\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/7\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=jewelery\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/8\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/30\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/john-hardy-womens-legends-naga-gold-silver-dragon-station-chain-bracelet\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/hydrating-face-serum-edition-6\": request timeout"
+
+running (07m44.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  77% ] 200/200 VUs  07m43.6s/10m00.0s
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=ring\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/19\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/mens-cotton-jacket\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=jacket\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=drive\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/performance-running-tee-edition-9\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=shirt\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/5\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-8\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/resistance-band-set-edition-3\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/charm-bracelet-edition-7\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/resistance-band-set-edition-7\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/2\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/abstract-canvas-print-edition-3\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=shirt\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/27\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=ring\": request timeout"
+time="2026-12-10T06:18:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-4\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/vintage-inspired-brooch-edition-4\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/19\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=bag\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-4\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cream-blush-palette-edition-5\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/belted-trench-coat-edition-9\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/weeknight-one-pan-recipes-edition-6\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/17\": request timeout"
+
+running (07m45.0s), 200/200 VUs, 5679 complete and 0 interrupted iterations
+default   [  77% ] 200/200 VUs  07m44.6s/10m00.0s
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/33\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/layered-chain-set-edition-5\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/25\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/classic-fit-oxford-shirt-edition-7\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/3\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-4\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/11\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/6\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=ring\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cargo-utility-pants-edition-7\": request timeout"
+time="2026-12-10T06:18:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/35\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=ring\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/intro-to-data-science-edition-9\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/20\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/samsung-49-inch-chg90-144hz-curved-gaming-monitor-lc49hg90dmnxza-super-ultrawide-screen-qled\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m46.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  78% ] 200/200 VUs  07m45.6s/10m00.0s
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/performance-running-tee-edition-5\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/samsung-49-inch-chg90-144hz-curved-gaming-monitor-lc49hg90dmnxza-super-ultrawide-screen-qled\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/bluetooth-speaker-pro-edition-3\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (07m47.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  78% ] 200/200 VUs  07m46.6s/10m00.0s
+time="2026-12-10T06:18:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (07m48.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  78% ] 200/200 VUs  07m47.6s/10m00.0s
+time="2026-12-10T06:18:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:18:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (07m49.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  78% ] 200/200 VUs  07m48.6s/10m00.0s
+time="2026-12-10T06:18:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (07m50.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  78% ] 200/200 VUs  07m49.6s/10m00.0s
+time="2026-12-10T06:18:58+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:18:59+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (07m51.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  78% ] 200/200 VUs  07m50.6s/10m00.0s
+time="2026-12-10T06:18:59+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:00+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m52.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  79% ] 200/200 VUs  07m51.6s/10m00.0s
+time="2026-12-10T06:19:00+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m53.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  79% ] 200/200 VUs  07m52.6s/10m00.0s
+time="2026-12-10T06:19:01+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:02+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m54.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  79% ] 200/200 VUs  07m53.6s/10m00.0s
+time="2026-12-10T06:19:02+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:03+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m55.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  79% ] 200/200 VUs  07m54.6s/10m00.0s
+time="2026-12-10T06:19:03+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (07m56.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  79% ] 200/200 VUs  07m55.6s/10m00.0s
+time="2026-12-10T06:19:04+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:19:05+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m57.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  79% ] 200/200 VUs  07m56.6s/10m00.0s
+time="2026-12-10T06:19:05+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:19:06+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m58.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  80% ] 200/200 VUs  07m57.6s/10m00.0s
+time="2026-12-10T06:19:06+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (07m59.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  80% ] 200/200 VUs  07m58.6s/10m00.0s
+time="2026-12-10T06:19:07+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:08+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (08m00.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  80% ] 200/200 VUs  07m59.6s/10m00.0s
+time="2026-12-10T06:19:08+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (08m01.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  80% ] 200/200 VUs  08m00.6s/10m00.0s
+
+running (08m02.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  80% ] 200/200 VUs  08m01.6s/10m00.0s
+
+running (08m03.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  80% ] 200/200 VUs  08m02.6s/10m00.0s
+
+running (08m04.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  81% ] 200/200 VUs  08m03.6s/10m00.0s
+
+running (08m05.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  81% ] 200/200 VUs  08m04.6s/10m00.0s
+
+running (08m06.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  81% ] 200/200 VUs  08m05.6s/10m00.0s
+
+running (08m07.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  81% ] 200/200 VUs  08m06.6s/10m00.0s
+
+running (08m08.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  81% ] 200/200 VUs  08m07.6s/10m00.0s
+
+running (08m09.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  81% ] 200/200 VUs  08m08.6s/10m00.0s
+
+running (08m10.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  82% ] 200/200 VUs  08m09.6s/10m00.0s
+
+running (08m11.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  82% ] 200/200 VUs  08m10.6s/10m00.0s
+
+running (08m12.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  82% ] 200/200 VUs  08m11.6s/10m00.0s
+
+running (08m13.0s), 200/200 VUs, 5681 complete and 0 interrupted iterations
+default   [  82% ] 200/200 VUs  08m12.6s/10m00.0s
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/ceramic-table-vase-set-edition-5/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=womens-clothing\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cargo-utility-pants-edition-3/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/18\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/7\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/23\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=womens-clothing\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/compact-sleeping-bag-edition-5/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/mens-cotton-jacket/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/linen-summer-blazer-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/mbj-womens-solid-short-sleeve-boat-neck-v\": request timeout"
+
+running (08m14.0s), 200/200 VUs, 5684 complete and 0 interrupted iterations
+default   [  82% ] 200/200 VUs  08m13.6s/10m00.0s
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/28\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/2\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/16\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/31\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/18\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/7\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/20\": request timeout"
+time="2026-12-10T06:19:22+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/29\": request timeout"
+
+running (08m15.0s), 200/200 VUs, 5687 complete and 0 interrupted iterations
+default   [  82% ] 200/200 VUs  08m14.6s/10m00.0s
+time="2026-12-10T06:19:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-8\": request timeout"
+time="2026-12-10T06:19:23+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/23\": request timeout"
+time="2026-12-10T06:19:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-8\": request timeout"
+time="2026-12-10T06:19:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wd-2tb-elements-portable-external-hard-drive-usb-30\": request timeout"
+time="2026-12-10T06:19:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=bag\": request timeout"
+time="2026-12-10T06:19:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/33\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/ceramic-table-vase-set-edition-5\": request timeout"
+
+running (08m16.0s), 200/200 VUs, 5689 complete and 0 interrupted iterations
+default   [  83% ] 200/200 VUs  08m15.6s/10m00.0s
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/weeknight-one-pan-recipes-edition-6\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/hydrating-face-serum-edition-10\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=bag\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/22\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pearl-strand-necklace-edition-10\": request timeout"
+time="2026-12-10T06:19:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (08m17.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  83% ] 200/200 VUs  08m16.6s/10m00.0s
+
+running (08m18.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  83% ] 200/200 VUs  08m17.6s/10m00.0s
+
+running (08m19.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  83% ] 200/200 VUs  08m18.6s/10m00.0s
+
+running (08m20.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  83% ] 200/200 VUs  08m19.6s/10m00.0s
+
+running (08m21.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  83% ] 200/200 VUs  08m20.6s/10m00.0s
+
+running (08m22.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  84% ] 200/200 VUs  08m21.6s/10m00.0s
+
+running (08m23.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  84% ] 200/200 VUs  08m22.6s/10m00.0s
+
+running (08m24.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  84% ] 200/200 VUs  08m23.6s/10m00.0s
+
+running (08m25.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  84% ] 200/200 VUs  08m24.6s/10m00.0s
+
+running (08m26.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  84% ] 200/200 VUs  08m25.6s/10m00.0s
+
+running (08m27.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  84% ] 200/200 VUs  08m26.6s/10m00.0s
+
+running (08m28.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  85% ] 200/200 VUs  08m27.6s/10m00.0s
+
+running (08m29.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  85% ] 200/200 VUs  08m28.6s/10m00.0s
+
+running (08m30.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  85% ] 200/200 VUs  08m29.6s/10m00.0s
+
+running (08m31.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  85% ] 200/200 VUs  08m30.6s/10m00.0s
+
+running (08m32.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  85% ] 200/200 VUs  08m31.6s/10m00.0s
+
+running (08m33.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  85% ] 200/200 VUs  08m32.6s/10m00.0s
+
+running (08m34.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  86% ] 200/200 VUs  08m33.6s/10m00.0s
+
+running (08m35.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  86% ] 200/200 VUs  08m34.6s/10m00.0s
+
+running (08m36.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  86% ] 200/200 VUs  08m35.6s/10m00.0s
+
+running (08m37.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  86% ] 200/200 VUs  08m36.6s/10m00.0s
+
+running (08m38.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  86% ] 200/200 VUs  08m37.6s/10m00.0s
+
+running (08m39.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  86% ] 200/200 VUs  08m38.6s/10m00.0s
+
+running (08m40.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  87% ] 200/200 VUs  08m39.6s/10m00.0s
+
+running (08m41.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  87% ] 200/200 VUs  08m40.6s/10m00.0s
+
+running (08m42.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  87% ] 200/200 VUs  08m41.6s/10m00.0s
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silicon-power-256gb-ssd-3d-nand-a55-slc-cache-performance-boost-sata-iii-25\": request timeout"
+
+running (08m43.0s), 200/200 VUs, 5691 complete and 0 interrupted iterations
+default   [  87% ] 200/200 VUs  08m42.6s/10m00.0s
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/21\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/27\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/13\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=home-decor\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/samsung-49-inch-chg90-144hz-curved-gaming-monitor-lc49hg90dmnxza-super-ultrawide-screen-qled\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/bluetooth-speaker-pro-edition-7/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/22\": request timeout"
+time="2026-12-10T06:19:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=home-decor\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/sandisk-ssd-plus-1tb-internal-ssd-sata-iii-6-gbs/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pearl-strand-necklace-edition-10/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/bamboo-hair-brush-edition-10/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silk-blend-camisole-edition-3/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/7\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/33\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/8\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=electronics\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/30\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/john-hardy-womens-legends-naga-gold-silver-dragon-station-chain-bracelet/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/hydrating-face-serum-edition-6/reviews?limit=10\": request timeout"
+
+running (08m44.0s), 200/200 VUs, 5695 complete and 0 interrupted iterations
+default   [  87% ] 200/200 VUs  08m43.6s/10m00.0s
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cargo-utility-pants-edition-3\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/19\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/mens-cotton-jacket/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc&category_slug=jewelery\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/performance-running-tee-edition-9/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/5\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/31\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/resistance-band-set-edition-3/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/29\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/charm-bracelet-edition-7/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/fjallraven-foldsack-no-1-backpack-fits-15-laptops\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/resistance-band-set-edition-7/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/resistance-band-set-edition-3\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/2\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/24\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pierced-owl-rose-gold-plated-stainless-steel-double\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/abstract-canvas-print-edition-3/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=womens-clothing\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/12\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/20\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=home-decor\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/23\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/scented-soy-candle-trio-edition-4\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/vintage-inspired-brooch-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/19\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/biylaclesen-womens-3-in-1-snowboard-jacket-winter-coats\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cream-blush-palette-edition-5/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=mens-clothing\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/belted-trench-coat-edition-9/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/weeknight-one-pan-recipes-edition-6/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/4\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/25\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/34\": request timeout"
+
+running (08m45.0s), 200/200 VUs, 5701 complete and 0 interrupted iterations
+default   [  87% ] 200/200 VUs  08m44.6s/10m00.0s
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/john-hardy-womens-legends-naga-gold-silver-dragon-station-chain-bracelet\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/9\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/danvouy-womens-t-shirt-casual-cotton-short\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/33\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/19\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/layered-chain-set-edition-5/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/25\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=bag\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=beauty\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/25\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc&category_slug=jewelery\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/classic-fit-oxford-shirt-edition-7/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/29\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cargo-utility-pants-edition-7/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/hydrating-face-serum-edition-10\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/3\": request timeout"
+time="2026-12-10T06:19:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/led-desk-lamp-with-usb-edition-4\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/12\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/intro-to-data-science-edition-9/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/20\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/samsung-49-inch-chg90-144hz-curved-gaming-monitor-lc49hg90dmnxza-super-ultrawide-screen-qled/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/scented-soy-candle-trio-edition-8\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+
+running (08m46.0s), 200/200 VUs, 5710 complete and 0 interrupted iterations
+default   [  88% ] 200/200 VUs  08m45.6s/10m00.0s
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/3\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/performance-running-tee-edition-5/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/merino-wool-crew-sweater-edition-6\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/samsung-49-inch-chg90-144hz-curved-gaming-monitor-lc49hg90dmnxza-super-ultrawide-screen-qled/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=ring\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/danvouy-womens-t-shirt-casual-cotton-short\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/8\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/scented-soy-candle-trio-edition-8\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/bluetooth-speaker-pro-edition-3/reviews?limit=10\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pearl-strand-necklace-edition-6\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/fjallraven-foldsack-no-1-backpack-fits-15-laptops\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=shirt\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/trail-running-shoes-edition-5\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-4\": request timeout"
+time="2026-12-10T06:19:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cream-blush-palette-edition-9\": request timeout"
+time="2026-12-10T06:19:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/vintage-inspired-brooch-edition-4\": request timeout"
+
+running (08m47.0s), 200/200 VUs, 5721 complete and 0 interrupted iterations
+default   [  88% ] 200/200 VUs  08m46.6s/10m00.0s
+time="2026-12-10T06:19:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:19:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silicon-power-256gb-ssd-3d-nand-a55-slc-cache-performance-boost-sata-iii-25\": request timeout"
+time="2026-12-10T06:19:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/charm-bracelet-edition-3\": request timeout"
+time="2026-12-10T06:19:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cropped-moto-jacket-edition-4\": request timeout"
+time="2026-12-10T06:19:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wd-2tb-elements-portable-external-hard-drive-usb-30\": request timeout"
+time="2026-12-10T06:19:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/linen-summer-blazer-edition-4\": request timeout"
+
+running (08m48.0s), 200/200 VUs, 5728 complete and 0 interrupted iterations
+default   [  88% ] 200/200 VUs  08m47.6s/10m00.0s
+time="2026-12-10T06:19:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=womens-clothing\": request timeout"
+time="2026-12-10T06:19:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/linen-summer-blazer-edition-4\": request timeout"
+
+running (08m49.0s), 200/200 VUs, 5732 complete and 0 interrupted iterations
+default   [  88% ] 200/200 VUs  08m48.6s/10m00.0s
+time="2026-12-10T06:19:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/linen-summer-blazer-edition-4\": request timeout"
+
+running (08m50.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  88% ] 200/200 VUs  08m49.6s/10m00.0s
+time="2026-12-10T06:19:58+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/linen-summer-blazer-edition-4\": request timeout"
+time="2026-12-10T06:19:59+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/linen-summer-blazer-edition-4\": request timeout"
+
+running (08m51.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  88% ] 200/200 VUs  08m50.6s/10m00.0s
+time="2026-12-10T06:19:59+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=electronics\": request timeout"
+time="2026-12-10T06:20:00+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+
+running (08m52.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  89% ] 200/200 VUs  08m51.6s/10m00.0s
+time="2026-12-10T06:20:00+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc&category_slug=sports-outdoors\": request timeout"
+
+running (08m53.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  89% ] 200/200 VUs  08m52.6s/10m00.0s
+time="2026-12-10T06:20:01+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=beauty\": request timeout"
+time="2026-12-10T06:20:02+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+
+running (08m54.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  89% ] 200/200 VUs  08m53.6s/10m00.0s
+time="2026-12-10T06:20:02+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id&category_slug=books\": request timeout"
+time="2026-12-10T06:20:03+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+
+running (08m55.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  89% ] 200/200 VUs  08m54.6s/10m00.0s
+time="2026-12-10T06:20:03+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silk-blend-camisole-edition-3\": request timeout"
+
+running (08m56.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  89% ] 200/200 VUs  08m55.6s/10m00.0s
+time="2026-12-10T06:20:04+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/led-desk-lamp-with-usb-edition-4\": request timeout"
+time="2026-12-10T06:20:05+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=womens-clothing\": request timeout"
+
+running (08m57.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  89% ] 200/200 VUs  08m56.6s/10m00.0s
+time="2026-12-10T06:20:05+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/led-desk-lamp-with-usb-edition-4\": request timeout"
+time="2026-12-10T06:20:06+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name\": request timeout"
+
+running (08m58.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  90% ] 200/200 VUs  08m57.6s/10m00.0s
+time="2026-12-10T06:20:06+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+
+running (08m59.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  90% ] 200/200 VUs  08m58.6s/10m00.0s
+time="2026-12-10T06:20:07+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc\": request timeout"
+time="2026-12-10T06:20:08+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc&category_slug=jewelery\": request timeout"
+
+running (09m00.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  90% ] 200/200 VUs  08m59.6s/10m00.0s
+time="2026-12-10T06:20:08+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=electronics\": request timeout"
+
+running (09m01.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  90% ] 200/200 VUs  09m00.6s/10m00.0s
+
+running (09m02.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  90% ] 200/200 VUs  09m01.6s/10m00.0s
+
+running (09m03.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  90% ] 200/200 VUs  09m02.6s/10m00.0s
+
+running (09m04.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  91% ] 200/200 VUs  09m03.6s/10m00.0s
+
+running (09m05.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  91% ] 200/200 VUs  09m04.6s/10m00.0s
+
+running (09m06.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  91% ] 200/200 VUs  09m05.6s/10m00.0s
+
+running (09m07.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  91% ] 200/200 VUs  09m06.6s/10m00.0s
+
+running (09m08.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  91% ] 200/200 VUs  09m07.6s/10m00.0s
+
+running (09m09.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  91% ] 200/200 VUs  09m08.6s/10m00.0s
+
+running (09m10.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  92% ] 200/200 VUs  09m09.6s/10m00.0s
+
+running (09m11.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  92% ] 200/200 VUs  09m10.6s/10m00.0s
+
+running (09m12.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  92% ] 200/200 VUs  09m11.6s/10m00.0s
+
+running (09m13.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  92% ] 200/200 VUs  09m12.6s/10m00.0s
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=id\": request timeout"
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=beauty\": request timeout"
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_asc&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc\": request timeout"
+time="2026-12-10T06:20:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=jewelery\": request timeout"
+
+running (09m14.0s), 200/200 VUs, 5733 complete and 0 interrupted iterations
+default   [  92% ] 200/200 VUs  09m13.6s/10m00.0s
+time="2026-12-10T06:20:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/vintage-inspired-brooch-edition-8\": request timeout"
+time="2026-12-10T06:20:22+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/29\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+
+running (09m15.0s), 200/200 VUs, 5734 complete and 0 interrupted iterations
+default   [  92% ] 200/200 VUs  09m14.6s/10m00.0s
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/23\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/world-history-atlas-edition-6\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wd-2tb-elements-portable-external-hard-drive-usb-30/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=drive\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=name&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:20:23+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/18\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=drive\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/ceramic-table-vase-set-edition-5/reviews?limit=10\": request timeout"
+
+running (09m16.0s), 200/200 VUs, 5735 complete and 0 interrupted iterations
+default   [  93% ] 200/200 VUs  09m15.6s/10m00.0s
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/weeknight-one-pan-recipes-edition-6/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/hydrating-face-serum-edition-10/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/merino-wool-crew-sweater-edition-6\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/collapsible-camping-chair-edition-4\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/lock-and-love-womens-removable-hooded-faux-leather-moto-biker-jacket\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/22\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pearl-strand-necklace-edition-10/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/7\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/abstract-canvas-print-edition-7\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/mens-casual-slim-fit\": request timeout"
+time="2026-12-10T06:20:24+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/16\": request timeout"
+time="2026-12-10T06:20:25+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/2\": request timeout"
+
+running (09m17.0s), 200/200 VUs, 5737 complete and 0 interrupted iterations
+default   [  93% ] 200/200 VUs  09m16.6s/10m00.0s
+time="2026-12-10T06:20:25+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/31\": request timeout"
+time="2026-12-10T06:20:25+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/20\": request timeout"
+
+running (09m18.0s), 200/200 VUs, 5739 complete and 0 interrupted iterations
+default   [  93% ] 200/200 VUs  09m17.6s/10m00.0s
+time="2026-12-10T06:20:26+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wd-2tb-elements-portable-external-hard-drive-usb-30\": request timeout"
+time="2026-12-10T06:20:26+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cream-blush-palette-edition-9\": request timeout"
+
+running (09m19.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  93% ] 199/200 VUs  09m18.6s/10m00.0s
+
+running (09m20.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  93% ] 199/200 VUs  09m19.6s/10m00.0s
+
+running (09m21.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  93% ] 199/200 VUs  09m20.6s/10m00.0s
+
+running (09m22.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  94% ] 199/200 VUs  09m21.6s/10m00.0s
+
+running (09m23.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  94% ] 199/200 VUs  09m22.6s/10m00.0s
+
+running (09m24.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  94% ] 199/200 VUs  09m23.6s/10m00.0s
+
+running (09m25.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  94% ] 199/200 VUs  09m24.6s/10m00.0s
+
+running (09m26.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  94% ] 199/200 VUs  09m25.6s/10m00.0s
+
+running (09m27.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  94% ] 199/200 VUs  09m26.6s/10m00.0s
+
+running (09m28.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  95% ] 199/200 VUs  09m27.6s/10m00.0s
+
+running (09m29.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  95% ] 199/200 VUs  09m28.6s/10m00.0s
+
+running (09m30.0s), 199/200 VUs, 5743 complete and 0 interrupted iterations
+default   [  95% ] 199/200 VUs  09m29.6s/10m00.0s
+
+running (09m31.0s), 197/200 VUs, 5743 complete and 2 interrupted iterations
+default   [  95% ] 197/200 VUs  09m30.6s/10m00.0s
+
+running (09m32.0s), 194/200 VUs, 5743 complete and 5 interrupted iterations
+default   [  95% ] 194/200 VUs  09m31.6s/10m00.0s
+
+running (09m33.0s), 191/200 VUs, 5743 complete and 8 interrupted iterations
+default   [  95% ] 191/200 VUs  09m32.6s/10m00.0s
+
+running (09m34.0s), 187/200 VUs, 5743 complete and 12 interrupted iterations
+default   [  96% ] 187/200 VUs  09m33.6s/10m00.0s
+
+running (09m35.0s), 184/200 VUs, 5743 complete and 15 interrupted iterations
+default   [  96% ] 184/200 VUs  09m34.6s/10m00.0s
+
+running (09m36.0s), 181/200 VUs, 5743 complete and 18 interrupted iterations
+default   [  96% ] 181/200 VUs  09m35.6s/10m00.0s
+
+running (09m37.0s), 177/200 VUs, 5743 complete and 22 interrupted iterations
+default   [  96% ] 177/200 VUs  09m36.6s/10m00.0s
+
+running (09m38.0s), 174/200 VUs, 5743 complete and 25 interrupted iterations
+default   [  96% ] 174/200 VUs  09m37.6s/10m00.0s
+
+running (09m39.0s), 171/200 VUs, 5743 complete and 28 interrupted iterations
+default   [  96% ] 171/200 VUs  09m38.6s/10m00.0s
+
+running (09m40.0s), 168/200 VUs, 5743 complete and 31 interrupted iterations
+default   [  97% ] 168/200 VUs  09m39.6s/10m00.0s
+
+running (09m41.0s), 165/200 VUs, 5743 complete and 34 interrupted iterations
+default   [  97% ] 165/200 VUs  09m40.6s/10m00.0s
+
+running (09m42.0s), 162/200 VUs, 5743 complete and 37 interrupted iterations
+default   [  97% ] 162/200 VUs  09m41.6s/10m00.0s
+
+running (09m43.0s), 158/200 VUs, 5743 complete and 41 interrupted iterations
+default   [  97% ] 158/200 VUs  09m42.6s/10m00.0s
+time="2026-12-10T06:20:51+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (09m44.0s), 155/200 VUs, 5743 complete and 44 interrupted iterations
+default   [  97% ] 155/200 VUs  09m43.6s/10m00.0s
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:52+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/13\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/layered-chain-set-edition-5\": request timeout"
+
+running (09m45.0s), 152/200 VUs, 5743 complete and 47 interrupted iterations
+default   [  97% ] 152/200 VUs  09m44.6s/10m00.0s
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/danvouy-womens-t-shirt-casual-cotton-short/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/solid-gold-petite-micropave\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=shirt\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/rain-jacket-women-windbreaker-striped-climbing-raincoats\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Post \"http://127.0.0.1:3000/cart/items\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=ring\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/weeknight-one-pan-recipes-edition-6\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=drive\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=bag\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/hydrating-face-serum-edition-10/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/led-desk-lamp-with-usb-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=drive\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:53+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/11\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/performance-running-tee-edition-5\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/22\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/scented-soy-candle-trio-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&sort=price_desc&category_slug=sports-outdoors\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/25\": request timeout"
+
+running (09m46.0s), 148/200 VUs, 5743 complete and 51 interrupted iterations
+default   [  98% ] 148/200 VUs  09m45.6s/10m00.0s
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/26\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/trail-running-shoes-edition-5\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/1\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/abstract-canvas-print-edition-3\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/14\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/merino-wool-crew-sweater-edition-6/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/24\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/danvouy-womens-t-shirt-casual-cotton-short/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silk-blend-camisole-edition-3\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/scented-soy-candle-trio-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/21\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/4\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/home-organization-workbook-edition-8\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/25\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/29\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/trail-running-shoes-edition-5/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cream-blush-palette-edition-9/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:54+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/john-hardy-womens-legends-naga-gold-silver-dragon-station-chain-bracelet\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/vintage-inspired-brooch-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/stainless-kettle-edition-10\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/19\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/29\": request timeout"
+
+running (09m47.0s), 144/200 VUs, 5744 complete and 54 interrupted iterations
+default   [  98% ] 144/200 VUs  09m46.6s/10m00.0s
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/world-history-atlas-edition-10\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pierced-owl-rose-gold-plated-stainless-steel-double\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/collapsible-camping-chair-edition-8\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/8\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/5\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wireless-noise-cancelling-headphones-edition-4\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/silicon-power-256gb-ssd-3d-nand-a55-slc-cache-performance-boost-sata-iii-25/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/cropped-moto-jacket-edition-4/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24&q=jacket\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/12\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/15\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/1\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/wd-2tb-elements-portable-external-hard-drive-usb-30/reviews?limit=10\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/cart\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/layered-chain-set-edition-9\": request timeout"
+time="2026-12-10T06:20:55+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/9\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/25\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/pearl-strand-necklace-edition-6\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+
+running (09m48.0s), 141/200 VUs, 5745 complete and 57 interrupted iterations
+default   [  98% ] 141/200 VUs  09m47.6s/10m00.0s
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/3\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/3\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/categories\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/12\": request timeout"
+time="2026-12-10T06:20:56+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/abstract-canvas-print-edition-7\": request timeout"
+
+running (09m49.0s), 133/200 VUs, 5751 complete and 61 interrupted iterations
+default   [  98% ] 133/200 VUs  09m48.6s/10m00.0s
+time="2026-12-10T06:20:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products?limit=24\": request timeout"
+time="2026-12-10T06:20:57+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/cart/items/8\": request timeout"
+time="2026-12-10T06:20:57+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/compact-sleeping-bag-edition-9\": request timeout"
+
+running (09m50.0s), 128/200 VUs, 5753 complete and 64 interrupted iterations
+default   [  98% ] 128/200 VUs  09m49.6s/10m00.0s
+
+running (09m51.0s), 125/200 VUs, 5754 complete and 67 interrupted iterations
+default   [  98% ] 125/200 VUs  09m50.6s/10m00.0s
+
+running (09m52.0s), 121/200 VUs, 5754 complete and 71 interrupted iterations
+default   [  99% ] 121/200 VUs  09m51.6s/10m00.0s
+
+running (09m53.0s), 118/200 VUs, 5754 complete and 74 interrupted iterations
+default   [  99% ] 118/200 VUs  09m52.6s/10m00.0s
+
+running (09m54.0s), 115/200 VUs, 5754 complete and 77 interrupted iterations
+default   [  99% ] 115/200 VUs  09m53.6s/10m00.0s
+
+running (09m55.0s), 112/200 VUs, 5754 complete and 80 interrupted iterations
+default   [  99% ] 112/200 VUs  09m54.6s/10m00.0s
+
+running (09m56.0s), 109/200 VUs, 5754 complete and 83 interrupted iterations
+default   [  99% ] 109/200 VUs  09m55.6s/10m00.0s
+
+running (09m57.0s), 107/200 VUs, 5754 complete and 85 interrupted iterations
+default   [  99% ] 107/200 VUs  09m56.6s/10m00.0s
+
+running (09m58.0s), 103/200 VUs, 5754 complete and 89 interrupted iterations
+default   [ 100% ] 103/200 VUs  09m57.6s/10m00.0s
+
+running (09m59.0s), 100/200 VUs, 5754 complete and 92 interrupted iterations
+default   [ 100% ] 100/200 VUs  09m58.6s/10m00.0s
+
+running (10m00.0s), 098/200 VUs, 5754 complete and 94 interrupted iterations
+default   [ 100% ] 098/200 VUs  09m59.6s/10m00.0s
+
+running (10m01.0s), 095/200 VUs, 5754 complete and 97 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m02.0s), 092/200 VUs, 5754 complete and 100 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m03.0s), 089/200 VUs, 5754 complete and 103 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m04.0s), 085/200 VUs, 5754 complete and 107 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m05.0s), 082/200 VUs, 5754 complete and 110 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m06.0s), 079/200 VUs, 5754 complete and 113 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m07.0s), 075/200 VUs, 5754 complete and 117 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m08.0s), 072/200 VUs, 5754 complete and 120 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m09.0s), 070/200 VUs, 5754 complete and 122 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m10.0s), 066/200 VUs, 5754 complete and 126 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m11.0s), 063/200 VUs, 5754 complete and 129 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m12.0s), 060/200 VUs, 5754 complete and 132 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m13.0s), 056/200 VUs, 5754 complete and 136 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+time="2026-12-10T06:21:21+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/white-gold-plated-princess\": request timeout"
+
+running (10m14.0s), 053/200 VUs, 5754 complete and 139 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+time="2026-12-10T06:21:22+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/vintage-inspired-brooch-edition-8/reviews?limit=10\": request timeout"
+time="2026-12-10T06:21:23+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/7\": request timeout"
+
+running (10m15.0s), 051/200 VUs, 5754 complete and 141 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+time="2026-12-10T06:21:23+02:00" level=warning msg="Request Failed" error="Get \"http://127.0.0.1:3000/products/slug/resistance-band-set-edition-3\": request timeout"
+
+running (10m16.0s), 047/200 VUs, 5754 complete and 145 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+time="2026-12-10T06:21:24+02:00" level=warning msg="Request Failed" error="Patch \"http://127.0.0.1:3000/cart/items/10\": request timeout"
+time="2026-12-10T06:21:24+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/7\": request timeout"
+time="2026-12-10T06:21:25+02:00" level=warning msg="Request Failed" error="Delete \"http://127.0.0.1:3000/wishlist/2\": request timeout"
+
+running (10m17.0s), 041/200 VUs, 5757 complete and 148 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m18.0s), 039/200 VUs, 5757 complete and 150 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+time="2026-12-10T06:21:26+02:00" level=warning msg="Request Failed" error="Put \"http://127.0.0.1:3000/wishlist/4\": request timeout"
+
+running (10m19.0s), 035/200 VUs, 5757 complete and 154 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m20.0s), 033/200 VUs, 5757 complete and 156 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m21.0s), 031/200 VUs, 5757 complete and 158 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m22.0s), 027/200 VUs, 5757 complete and 162 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m23.0s), 024/200 VUs, 5757 complete and 165 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m24.0s), 021/200 VUs, 5757 complete and 168 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m25.0s), 017/200 VUs, 5757 complete and 172 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m26.0s), 014/200 VUs, 5757 complete and 175 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m27.0s), 011/200 VUs, 5757 complete and 178 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m28.0s), 008/200 VUs, 5757 complete and 181 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m29.0s), 005/200 VUs, 5757 complete and 184 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+running (10m30.0s), 002/200 VUs, 5757 complete and 187 interrupted iterations
+default ↓ [ 100% ] 098/200 VUs  10m0s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=98.30%
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=194.6ms
+    ✗ 'p(99)<1500' p(99)=1m0s
+
+      {name:GET /products}
+      ✓ 'p(95)<400' p(95)=194.95ms
+
+      {name:GET /products/slug/:slug}
+      ✓ 'p(95)<300' p(95)=140.82ms
+
+      {name:POST /cart/items}
+      ✓ 'p(95)<500' p(95)=210.46ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=1.69%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 31610  50.147738/s
+    checks_succeeded...: 98.30% 31073 out of 31610
+    checks_failed......: 1.69%  537 out of 31610
+
+    ✗ product list 200
+      ↳  98% — ✓ 5791 / ✗ 104
+    ✗ product detail 200
+      ↳  98% — ✓ 5743 / ✗ 103
+    ✗ categories 200
+      ↳  97% — ✓ 4047 / ✗ 84
+    ✗ wishlist add 2xx
+      ↳  98% — ✓ 1747 / ✗ 23
+    ✗ cart add 2xx
+      ↳  99% — ✓ 1744 / ✗ 15
+    ✗ search 200
+      ↳  97% — ✓ 1182 / ✗ 25
+    ✗ cart 200
+      ↳  98% — ✓ 1721 / ✗ 34
+    ✗ cart update 2xx
+      ↳  98% — ✓ 1718 / ✗ 29
+    ✗ reviews 200
+      ↳  98% — ✓ 3977 / ✗ 59
+    ✗ cart remove 2xx
+      ↳  97% — ✓ 1703 / ✗ 38
+    ✗ wishlist remove 2xx
+      ↳  98% — ✓ 1700 / ✗ 23
+
+    HTTP
+    http_req_duration.....................: avg=1.05s    min=1.2ms  med=13.34ms max=1m0s   p(90)=72.85ms p(95)=194.6ms 
+      { expected_response:true }..........: avg=56.9ms   min=1.2ms  med=13.07ms max=30.97s p(90)=58.2ms  p(95)=131.63ms
+      { name:GET /products }..............: avg=1.12s    min=4.8ms  med=16.33ms max=1m0s   p(90)=72.16ms p(95)=194.95ms
+      { name:GET /products/slug/:slug }...: avg=1.09s    min=1.2ms  med=6.3ms   max=1m0s   p(90)=56.42ms p(95)=140.82ms
+      { name:POST /cart/items }...........: avg=560.94ms min=9.31ms med=22.05ms max=1m0s   p(90)=112.6ms p(95)=210.46ms
+    http_req_failed.......................: 1.69%  537 out of 31618
+    http_reqs.............................: 31618  50.16043/s
+
+    EXECUTION
+    iteration_duration....................: avg=7.01s    min=2.07s  med=5.09s   max=3m39s  p(90)=7.24s   p(95)=7.77s   
+    iterations............................: 5757   9.133202/s
+    vus...................................: 2      min=1            max=200
+    vus_max...............................: 200    min=200          max=200
+
+    NETWORK
+    data_received.........................: 105 MB 167 kB/s
+    data_sent.............................: 8.8 MB 14 kB/s
+
+
+
+
+running (10m30.3s), 000/200 VUs, 5757 complete and 189 interrupted iterations
+default ✓ [ 100% ] 000/200 VUs  10m0s
+time="2026-12-10T06:21:38+02:00" level=error msg="thresholds on metrics 'checks, http_req_duration, http_req_failed' have been crossed"

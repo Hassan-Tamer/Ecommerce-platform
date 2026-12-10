@@ -1,0 +1,708 @@
+{
+  "root_group": {
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": {
+      "browse": {
+        "name": "browse",
+        "path": "::browse",
+        "id": "c62c581410cd619dd49525ef1ffbe4b0",
+        "groups": {},
+        "checks": {
+          "categories 200": {
+            "passes": 6,
+            "fails": 0,
+            "name": "categories 200",
+            "path": "::browse::categories 200",
+            "id": "05de0b4480e7adf912534f1c9d0d78fc"
+          },
+          "product list 200": {
+            "name": "product list 200",
+            "path": "::browse::product list 200",
+            "id": "4e913f9432107eb7289aaaf7bfbf3c01",
+            "passes": 6,
+            "fails": 0
+          },
+          "product detail 200": {
+            "path": "::browse::product detail 200",
+            "id": "eaecebdde08a679097c2b20a15d6c5d7",
+            "passes": 6,
+            "fails": 0,
+            "name": "product detail 200"
+          },
+          "reviews 200": {
+            "fails": 0,
+            "name": "reviews 200",
+            "path": "::browse::reviews 200",
+            "id": "9dae4e8a57ff0179507c9bbbb377cbfd",
+            "passes": 6
+          },
+          "search 200": {
+            "path": "::browse::search 200",
+            "id": "88c17cd3f8ab11b5b52613c15a3fa5b1",
+            "passes": 1,
+            "fails": 0,
+            "name": "search 200"
+          }
+        }
+      },
+      "shop": {
+        "groups": {},
+        "checks": {
+          "product list 200": {
+            "name": "product list 200",
+            "path": "::shop::product list 200",
+            "id": "05e8a7d694121dddf1ebeef5e368b6c1",
+            "passes": 1,
+            "fails": 0
+          },
+          "product detail 200": {
+            "fails": 0,
+            "name": "product detail 200",
+            "path": "::shop::product detail 200",
+            "id": "c0f059cc9701e54e81be4fe95b819713",
+            "passes": 1
+          },
+          "wishlist add 2xx": {
+            "name": "wishlist add 2xx",
+            "path": "::shop::wishlist add 2xx",
+            "id": "b20e6d4996dce0ee86deee0076143a02",
+            "passes": 1,
+            "fails": 0
+          },
+          "cart add 2xx": {
+            "fails": 0,
+            "name": "cart add 2xx",
+            "path": "::shop::cart add 2xx",
+            "id": "aa9d2c5538a91a0361f0db41a6df4a1f",
+            "passes": 1
+          },
+          "cart 200": {
+            "path": "::shop::cart 200",
+            "id": "7bf35add1d0b0c882d697df94ee4d2d9",
+            "passes": 1,
+            "fails": 0,
+            "name": "cart 200"
+          },
+          "cart update 2xx": {
+            "name": "cart update 2xx",
+            "path": "::shop::cart update 2xx",
+            "id": "45ad791c27d68d8179e9d879e7d93794",
+            "passes": 1,
+            "fails": 0
+          },
+          "cart remove 2xx": {
+            "path": "::shop::cart remove 2xx",
+            "id": "7fdc57c9a8a6ee66857cefe7d80ed64c",
+            "passes": 1,
+            "fails": 0,
+            "name": "cart remove 2xx"
+          },
+          "wishlist remove 2xx": {
+            "passes": 1,
+            "fails": 0,
+            "name": "wishlist remove 2xx",
+            "path": "::shop::wishlist remove 2xx",
+            "id": "51a07892f868a596e8560fd1cc7cebae"
+          }
+        },
+        "name": "shop",
+        "path": "::shop",
+        "id": "2dcefeabd7332e4b7fedeecb08f57de6"
+      }
+    },
+    "checks": {},
+    "name": ""
+  },
+  "metrics": {
+    "data_received": {
+      "rate": 5221.61471315216,
+      "count": 172182
+    },
+    "vus": {
+      "max": 1,
+      "value": 1,
+      "min": 1
+    },
+    "checks": {
+      "passes": 33,
+      "fails": 0,
+      "thresholds": {
+        "rate>0.99": false
+      },
+      "value": 1
+    },
+    "http_req_duration": {
+      "avg": 18.20821163414634,
+      "min": 1.703914,
+      "med": 12.731818,
+      "max": 79.92096,
+      "p(90)": 58.861247,
+      "p(95)": 62.44758,
+      "p(99)": 73.81842360000002,
+      "thresholds": {
+        "p(95)<500": false,
+        "p(99)<1500": false
+      }
+    },
+    "http_req_duration{name:POST /cart/items}": {
+      "max": 17.291871,
+      "p(90)": 17.291871,
+      "p(95)": 17.291871,
+      "p(99)": 17.291871,
+      "avg": 17.291871,
+      "min": 17.291871,
+      "med": 17.291871,
+      "thresholds": {
+        "p(95)<500": false
+      }
+    },
+    "http_req_failed": {
+      "passes": 0,
+      "fails": 41,
+      "thresholds": {
+        "rate<0.01": false
+      },
+      "value": 0
+    },
+    "http_req_duration{expected_response:true}": {
+      "p(90)": 58.861247,
+      "p(95)": 62.44758,
+      "p(99)": 73.81842360000002,
+      "avg": 18.20821163414634,
+      "min": 1.703914,
+      "med": 12.731818,
+      "max": 79.92096
+    },
+    "http_req_blocked": {
+      "min": 0.002663,
+      "med": 0.008433,
+      "max": 0.625156,
+      "p(90)": 0.014674,
+      "p(95)": 0.020328,
+      "p(99)": 0.43998920000000064,
+      "avg": 0.0272469756097561
+    },
+    "data_sent": {
+      "count": 9444,
+      "rate": 286.40002643138655
+    },
+    "http_req_tls_handshaking": {
+      "p(99)": 0,
+      "avg": 0,
+      "min": 0,
+      "med": 0,
+      "max": 0,
+      "p(90)": 0,
+      "p(95)": 0
+    },
+    "http_req_receiving": {
+      "p(99)": 0.33470460000000035,
+      "avg": 0.12799504878048779,
+      "min": 0.046552,
+      "med": 0.110377,
+      "max": 0.426729,
+      "p(90)": 0.179001,
+      "p(95)": 0.195912
+    },
+    "http_reqs": {
+      "count": 41,
+      "rate": 1.2433715675229615
+    },
+    "http_req_duration{name:GET /products}": {
+      "p(99)": 21.01108369,
+      "avg": 13.876956999999999,
+      "min": 5.762849,
+      "med": 14.577006,
+      "max": 21.148146,
+      "p(90)": 19.7775229,
+      "p(95)": 20.46283445,
+      "thresholds": {
+        "p(95)<400": false
+      }
+    },
+    "iterations": {
+      "count": 7,
+      "rate": 0.21228295055270074
+    },
+    "iteration_duration": {
+      "avg": 4657.558081571428,
+      "min": 3373.672223,
+      "med": 4447.062486,
+      "max": 6788.752783,
+      "p(90)": 5838.8221762,
+      "p(95)": 6313.787479599999,
+      "p(99)": 6693.759722319999
+    },
+    "vus_max": {
+      "max": 1,
+      "value": 1,
+      "min": 1
+    },
+    "http_req_sending": {
+      "p(95)": 0.049741,
+      "p(99)": 0.06375780000000002,
+      "avg": 0.03063170731707317,
+      "min": 0.0075,
+      "med": 0.031331,
+      "max": 0.070891,
+      "p(90)": 0.043495
+    },
+    "http_req_duration{name:GET /products/slug/:slug}": {
+      "p(90)": 15.321612600000002,
+      "p(95)": 16.526445299999995,
+      "p(99)": 17.490311459999997,
+      "avg": 10.526961142857143,
+      "min": 5.009548,
+      "med": 12.503413,
+      "max": 17.731278,
+      "thresholds": {
+        "p(95)<300": false
+      }
+    },
+    "http_req_connecting": {
+      "min": 0,
+      "med": 0,
+      "max": 0.105139,
+      "p(90)": 0,
+      "p(95)": 0,
+      "p(99)": 0.1040058,
+      "avg": 0.005059634146341464
+    },
+    "http_req_waiting": {
+      "min": 1.542569,
+      "med": 12.561003,
+      "max": 79.691511,
+      "p(90)": 58.711897,
+      "p(95)": 62.356193,
+      "p(99)": 73.60249340000003,
+      "avg": 18.04958487804878
+    },
+    "group_duration": {
+      "avg": 4657.439555,
+      "min": 3373.578763,
+      "med": 4446.949341,
+      "max": 6788.670559,
+      "p(90)": 5838.7346656,
+      "p(95)": 6313.702612299999,
+      "p(99)": 6693.6769696599995
+    }
+  },
+  "setup_data": {
+    "categories": [
+      "beauty",
+      "books",
+      "electronics",
+      "home-decor",
+      "jewelery",
+      "mens-clothing",
+      "sports-outdoors",
+      "womens-clothing"
+    ],
+    "products": [
+      {
+        "id": 1,
+        "slug": "fjallraven-foldsack-no-1-backpack-fits-15-laptops"
+      },
+      {
+        "id": 2,
+        "slug": "mens-casual-premium-slim-fit-t-shirts"
+      },
+      {
+        "id": 3,
+        "slug": "mens-cotton-jacket"
+      },
+      {
+        "id": 4,
+        "slug": "mens-casual-slim-fit"
+      },
+      {
+        "id": 5,
+        "slug": "john-hardy-womens-legends-naga-gold-silver-dragon-station-chain-bracelet"
+      },
+      {
+        "slug": "solid-gold-petite-micropave",
+        "id": 6
+      },
+      {
+        "id": 7,
+        "slug": "white-gold-plated-princess"
+      },
+      {
+        "id": 8,
+        "slug": "pierced-owl-rose-gold-plated-stainless-steel-double"
+      },
+      {
+        "id": 9,
+        "slug": "wd-2tb-elements-portable-external-hard-drive-usb-30"
+      },
+      {
+        "id": 10,
+        "slug": "sandisk-ssd-plus-1tb-internal-ssd-sata-iii-6-gbs"
+      },
+      {
+        "id": 11,
+        "slug": "silicon-power-256gb-ssd-3d-nand-a55-slc-cache-performance-boost-sata-iii-25"
+      },
+      {
+        "id": 12,
+        "slug": "wd-4tb-gaming-drive-works-with-playstation-4-portable-external-hard-drive"
+      },
+      {
+        "id": 13,
+        "slug": "acer-sb220q-bi-215-inches-full-hd-1920-x-1080-ips-ultra-thin"
+      },
+      {
+        "id": 14,
+        "slug": "samsung-49-inch-chg90-144hz-curved-gaming-monitor-lc49hg90dmnxza-super-ultrawide-screen-qled"
+      },
+      {
+        "id": 15,
+        "slug": "biylaclesen-womens-3-in-1-snowboard-jacket-winter-coats"
+      },
+      {
+        "id": 16,
+        "slug": "lock-and-love-womens-removable-hooded-faux-leather-moto-biker-jacket"
+      },
+      {
+        "id": 17,
+        "slug": "rain-jacket-women-windbreaker-striped-climbing-raincoats"
+      },
+      {
+        "id": 18,
+        "slug": "mbj-womens-solid-short-sleeve-boat-neck-v"
+      },
+      {
+        "slug": "opna-womens-short-sleeve-moisture",
+        "id": 19
+      },
+      {
+        "id": 20,
+        "slug": "danvouy-womens-t-shirt-casual-cotton-short"
+      },
+      {
+        "id": 21,
+        "slug": "classic-fit-oxford-shirt-edition-3"
+      },
+      {
+        "id": 22,
+        "slug": "rose-gold-hoop-earrings-edition-3"
+      },
+      {
+        "id": 23,
+        "slug": "bluetooth-speaker-pro-edition-3"
+      },
+      {
+        "id": 24,
+        "slug": "silk-blend-camisole-edition-3"
+      },
+      {
+        "id": 25,
+        "slug": "abstract-canvas-print-edition-3"
+      },
+      {
+        "id": 26,
+        "slug": "resistance-band-set-edition-3"
+      },
+      {
+        "id": 27,
+        "slug": "vitamin-c-brightening-toner-edition-3"
+      },
+      {
+        "slug": "personal-finance-essentials-edition-3",
+        "id": 28
+      },
+      {
+        "id": 29,
+        "slug": "cargo-utility-pants-edition-3"
+      },
+      {
+        "id": 30,
+        "slug": "charm-bracelet-edition-3"
+      },
+      {
+        "id": 31,
+        "slug": "wireless-noise-cancelling-headphones-edition-4"
+      },
+      {
+        "id": 32,
+        "slug": "high-rise-wide-leg-jeans-edition-4"
+      },
+      {
+        "id": 33,
+        "slug": "scented-soy-candle-trio-edition-4"
+      },
+      {
+        "id": 34,
+        "slug": "collapsible-camping-chair-edition-4"
+      },
+      {
+        "id": 35,
+        "slug": "volumizing-mascara-edition-4"
+      },
+      {
+        "slug": "home-organization-workbook-edition-4",
+        "id": 36
+      },
+      {
+        "id": 37,
+        "slug": "linen-summer-blazer-edition-4"
+      },
+      {
+        "id": 38,
+        "slug": "vintage-inspired-brooch-edition-4"
+      },
+      {
+        "slug": "led-desk-lamp-with-usb-edition-4",
+        "id": 39
+      },
+      {
+        "id": 40,
+        "slug": "cropped-moto-jacket-edition-4"
+      },
+      {
+        "id": 41,
+        "slug": "ceramic-table-vase-set-edition-5"
+      },
+      {
+        "id": 42,
+        "slug": "trail-running-shoes-edition-5"
+      },
+      {
+        "id": 43,
+        "slug": "cream-blush-palette-edition-5"
+      },
+      {
+        "id": 44,
+        "slug": "intro-to-data-science-edition-5"
+      },
+      {
+        "slug": "performance-running-tee-edition-5",
+        "id": 45
+      },
+      {
+        "id": 46,
+        "slug": "layered-chain-set-edition-5"
+      },
+      {
+        "id": 47,
+        "slug": "smart-home-voice-assistant-edition-5"
+      },
+      {
+        "id": 48,
+        "slug": "belted-trench-coat-edition-5"
+      },
+      {
+        "slug": "glass-meal-prep-containers-edition-5",
+        "id": 49
+      },
+      {
+        "id": 50,
+        "slug": "compact-sleeping-bag-edition-5"
+      },
+      {
+        "id": 51,
+        "slug": "hydrating-face-serum-edition-6"
+      },
+      {
+        "id": 52,
+        "slug": "weeknight-one-pan-recipes-edition-6"
+      },
+      {
+        "id": 53,
+        "slug": "merino-wool-crew-sweater-edition-6"
+      },
+      {
+        "id": 54,
+        "slug": "pearl-strand-necklace-edition-6"
+      },
+      {
+        "id": 55,
+        "slug": "mechanical-gaming-keyboard-edition-6"
+      },
+      {
+        "id": 56,
+        "slug": "relaxed-linen-trousers-edition-6"
+      },
+      {
+        "id": 57,
+        "slug": "stainless-kettle-edition-6"
+      },
+      {
+        "id": 58,
+        "slug": "foam-roller-edition-6"
+      },
+      {
+        "id": 59,
+        "slug": "bamboo-hair-brush-edition-6"
+      },
+      {
+        "id": 60,
+        "slug": "world-history-atlas-edition-6"
+      },
+      {
+        "id": 61,
+        "slug": "classic-fit-oxford-shirt-edition-7"
+      },
+      {
+        "id": 62,
+        "slug": "rose-gold-hoop-earrings-edition-7"
+      },
+      {
+        "id": 63,
+        "slug": "bluetooth-speaker-pro-edition-7"
+      },
+      {
+        "id": 64,
+        "slug": "silk-blend-camisole-edition-7"
+      },
+      {
+        "id": 65,
+        "slug": "abstract-canvas-print-edition-7"
+      },
+      {
+        "id": 66,
+        "slug": "resistance-band-set-edition-7"
+      },
+      {
+        "id": 67,
+        "slug": "vitamin-c-brightening-toner-edition-7"
+      },
+      {
+        "id": 68,
+        "slug": "personal-finance-essentials-edition-7"
+      },
+      {
+        "id": 69,
+        "slug": "cargo-utility-pants-edition-7"
+      },
+      {
+        "id": 70,
+        "slug": "charm-bracelet-edition-7"
+      },
+      {
+        "id": 71,
+        "slug": "wireless-noise-cancelling-headphones-edition-8"
+      },
+      {
+        "id": 72,
+        "slug": "high-rise-wide-leg-jeans-edition-8"
+      },
+      {
+        "id": 73,
+        "slug": "scented-soy-candle-trio-edition-8"
+      },
+      {
+        "id": 74,
+        "slug": "collapsible-camping-chair-edition-8"
+      },
+      {
+        "id": 75,
+        "slug": "volumizing-mascara-edition-8"
+      },
+      {
+        "id": 76,
+        "slug": "home-organization-workbook-edition-8"
+      },
+      {
+        "id": 77,
+        "slug": "linen-summer-blazer-edition-8"
+      },
+      {
+        "id": 78,
+        "slug": "vintage-inspired-brooch-edition-8"
+      },
+      {
+        "slug": "led-desk-lamp-with-usb-edition-8",
+        "id": 79
+      },
+      {
+        "id": 80,
+        "slug": "cropped-moto-jacket-edition-8"
+      },
+      {
+        "slug": "ceramic-table-vase-set-edition-9",
+        "id": 81
+      },
+      {
+        "id": 82,
+        "slug": "trail-running-shoes-edition-9"
+      },
+      {
+        "id": 83,
+        "slug": "cream-blush-palette-edition-9"
+      },
+      {
+        "id": 84,
+        "slug": "intro-to-data-science-edition-9"
+      },
+      {
+        "id": 85,
+        "slug": "performance-running-tee-edition-9"
+      },
+      {
+        "id": 86,
+        "slug": "layered-chain-set-edition-9"
+      },
+      {
+        "id": 87,
+        "slug": "smart-home-voice-assistant-edition-9"
+      },
+      {
+        "id": 88,
+        "slug": "belted-trench-coat-edition-9"
+      },
+      {
+        "id": 89,
+        "slug": "glass-meal-prep-containers-edition-9"
+      },
+      {
+        "id": 90,
+        "slug": "compact-sleeping-bag-edition-9"
+      },
+      {
+        "id": 91,
+        "slug": "hydrating-face-serum-edition-10"
+      },
+      {
+        "id": 92,
+        "slug": "weeknight-one-pan-recipes-edition-10"
+      },
+      {
+        "id": 93,
+        "slug": "merino-wool-crew-sweater-edition-10"
+      },
+      {
+        "id": 94,
+        "slug": "pearl-strand-necklace-edition-10"
+      },
+      {
+        "id": 95,
+        "slug": "mechanical-gaming-keyboard-edition-10"
+      },
+      {
+        "id": 96,
+        "slug": "relaxed-linen-trousers-edition-10"
+      },
+      {
+        "id": 97,
+        "slug": "stainless-kettle-edition-10"
+      },
+      {
+        "id": 98,
+        "slug": "foam-roller-edition-10"
+      },
+      {
+        "id": 99,
+        "slug": "bamboo-hair-brush-edition-10"
+      },
+      {
+        "slug": "world-history-atlas-edition-10",
+        "id": 100
+      }
+    ],
+    "tokens": [
+      "<removed 5 tokens>"
+    ]
+  }
+}

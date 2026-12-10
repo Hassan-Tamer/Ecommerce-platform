@@ -1,0 +1,2 @@
+# API logs from load-test runs: several MB each, kept locally only
+results/**/server.log

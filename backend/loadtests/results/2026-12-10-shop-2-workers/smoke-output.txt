@@ -1,0 +1,180 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: loadtests/shop.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 1m0s max duration (incl. graceful stop):
+              * default: 1 looping VUs for 30s (gracefulStop: 30s)
+
+
+running (0m01.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   2% ] 1 VUs  00.6s/30s
+
+running (0m02.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   5% ] 1 VUs  01.6s/30s
+
+running (0m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   9% ] 1 VUs  02.6s/30s
+
+running (0m04.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  12% ] 1 VUs  03.6s/30s
+
+running (0m05.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  15% ] 1 VUs  04.6s/30s
+
+running (0m06.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  19% ] 1 VUs  05.6s/30s
+
+running (0m07.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  22% ] 1 VUs  06.6s/30s
+
+running (0m08.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  25% ] 1 VUs  07.6s/30s
+
+running (0m09.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  29% ] 1 VUs  08.6s/30s
+
+running (0m10.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  32% ] 1 VUs  09.6s/30s
+
+running (0m11.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  35% ] 1 VUs  10.6s/30s
+
+running (0m12.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  39% ] 1 VUs  11.6s/30s
+
+running (0m13.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  42% ] 1 VUs  12.6s/30s
+
+running (0m14.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  45% ] 1 VUs  13.6s/30s
+
+running (0m15.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  49% ] 1 VUs  14.6s/30s
+
+running (0m16.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  52% ] 1 VUs  15.6s/30s
+
+running (0m17.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default   [  55% ] 1 VUs  16.6s/30s
+
+running (0m18.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default   [  59% ] 1 VUs  17.6s/30s
+
+running (0m19.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default   [  62% ] 1 VUs  18.6s/30s
+
+running (0m20.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default   [  65% ] 1 VUs  19.6s/30s
+
+running (0m21.0s), 1/1 VUs, 4 complete and 0 interrupted iterations
+default   [  69% ] 1 VUs  20.6s/30s
+
+running (0m22.0s), 1/1 VUs, 4 complete and 0 interrupted iterations
+default   [  72% ] 1 VUs  21.6s/30s
+
+running (0m23.0s), 1/1 VUs, 4 complete and 0 interrupted iterations
+default   [  75% ] 1 VUs  22.6s/30s
+
+running (0m24.0s), 1/1 VUs, 4 complete and 0 interrupted iterations
+default   [  79% ] 1 VUs  23.6s/30s
+
+running (0m25.0s), 1/1 VUs, 4 complete and 0 interrupted iterations
+default   [  82% ] 1 VUs  24.6s/30s
+
+running (0m26.0s), 1/1 VUs, 5 complete and 0 interrupted iterations
+default   [  85% ] 1 VUs  25.6s/30s
+
+running (0m27.0s), 1/1 VUs, 5 complete and 0 interrupted iterations
+default   [  89% ] 1 VUs  26.6s/30s
+
+running (0m28.0s), 1/1 VUs, 5 complete and 0 interrupted iterations
+default   [  92% ] 1 VUs  27.6s/30s
+
+running (0m29.0s), 1/1 VUs, 5 complete and 0 interrupted iterations
+default   [  95% ] 1 VUs  28.6s/30s
+
+running (0m30.0s), 1/1 VUs, 6 complete and 0 interrupted iterations
+default   [  99% ] 1 VUs  29.6s/30s
+
+running (0m31.0s), 1/1 VUs, 6 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m32.0s), 1/1 VUs, 6 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m33.0s), 1/1 VUs, 6 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration
+    ✓ 'p(95)<500' p(95)=65.88ms
+    ✓ 'p(99)<1500' p(99)=74.24ms
+
+      {name:GET /products}
+      ✓ 'p(95)<400' p(95)=23.61ms
+
+      {name:GET /products/slug/:slug}
+      ✓ 'p(95)<300' p(95)=15.53ms
+
+      {name:POST /cart/items}
+      ✓ 'p(95)<500' p(95)=29.39ms
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 34      1.009845/s
+    checks_succeeded...: 100.00% 34 out of 34
+    checks_failed......: 0.00%   0 out of 34
+
+    ✓ categories 200
+    ✓ product list 200
+    ✓ product detail 200
+    ✓ reviews 200
+    ✓ search 200
+    ✓ wishlist add 2xx
+    ✓ cart add 2xx
+    ✓ cart 200
+    ✓ cart update 2xx
+    ✓ cart remove 2xx
+    ✓ wishlist remove 2xx
+
+    HTTP
+    http_req_duration.....................: avg=19.62ms min=2.61ms  med=13.97ms max=76.25ms p(90)=55.14ms p(95)=65.88ms p(99)=74.24ms
+      { expected_response:true }..........: avg=19.62ms min=2.61ms  med=13.97ms max=76.25ms p(90)=55.14ms p(95)=65.88ms p(99)=74.24ms
+      { name:GET /products }..............: avg=18.23ms min=7.44ms  med=20.41ms max=24.8ms  p(90)=22.42ms p(95)=23.61ms p(99)=24.56ms
+      { name:GET /products/slug/:slug }...: avg=10.51ms min=2.81ms  med=13.93ms max=16.11ms p(90)=14.95ms p(95)=15.53ms p(99)=15.99ms
+      { name:POST /cart/items }...........: avg=29.39ms min=29.39ms med=29.39ms max=29.39ms p(90)=29.39ms p(95)=29.39ms p(99)=29.39ms
+    http_req_failed.......................: 0.00%  0 out of 42
+    http_reqs.............................: 42     1.247455/s
+
+    EXECUTION
+    iteration_duration....................: avg=4.75s   min=2.78s   med=4.76s   max=7.36s   p(90)=6.32s   p(95)=6.84s   p(99)=7.25s  
+    iterations............................: 7      0.207909/s
+    vus...................................: 1      min=1       max=1
+    vus_max...............................: 1      min=1       max=1
+
+    NETWORK
+    data_received.........................: 174 kB 5.2 kB/s
+    data_sent.............................: 9.5 kB 282 B/s
+
+
+
+
+running (0m33.7s), 0/1 VUs, 7 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  30s

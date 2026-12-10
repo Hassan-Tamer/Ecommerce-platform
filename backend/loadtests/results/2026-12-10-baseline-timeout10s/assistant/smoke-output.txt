@@ -1,0 +1,192 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: loadtests/assistant.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 1 max VUs, 1m0s max duration (incl. graceful stop):
+              * default: 1 looping VUs for 30s (gracefulStop: 30s)
+
+
+Run       [ 100% ] setup()
+default   [   0% ]
+
+Run       [ 100% ] setup()
+default   [   0% ]
+time="2026-12-10T06:56:18+02:00" level=info msg="Mock LLM: 1000 ms per call, 1 tool round(s) per message" source=console
+
+running (0m03.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   3% ] 1 VUs  00.8s/30s
+
+running (0m04.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   6% ] 1 VUs  01.8s/30s
+
+running (0m05.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [   9% ] 1 VUs  02.8s/30s
+
+running (0m06.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  13% ] 1 VUs  03.8s/30s
+
+running (0m07.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  16% ] 1 VUs  04.8s/30s
+
+running (0m08.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  19% ] 1 VUs  05.8s/30s
+
+running (0m09.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  23% ] 1 VUs  06.8s/30s
+
+running (0m10.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  26% ] 1 VUs  07.8s/30s
+
+running (0m11.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  29% ] 1 VUs  08.8s/30s
+
+running (0m12.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  33% ] 1 VUs  09.8s/30s
+
+running (0m13.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
+default   [  36% ] 1 VUs  10.8s/30s
+
+running (0m14.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  39% ] 1 VUs  11.8s/30s
+
+running (0m15.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  43% ] 1 VUs  12.8s/30s
+
+running (0m16.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  46% ] 1 VUs  13.8s/30s
+
+running (0m17.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  49% ] 1 VUs  14.8s/30s
+
+running (0m18.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  53% ] 1 VUs  15.8s/30s
+
+running (0m19.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  56% ] 1 VUs  16.8s/30s
+
+running (0m20.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  59% ] 1 VUs  17.8s/30s
+
+running (0m21.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  63% ] 1 VUs  18.8s/30s
+
+running (0m22.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  66% ] 1 VUs  19.8s/30s
+
+running (0m23.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  69% ] 1 VUs  20.8s/30s
+
+running (0m24.0s), 1/1 VUs, 1 complete and 0 interrupted iterations
+default   [  73% ] 1 VUs  21.8s/30s
+
+running (0m25.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  76% ] 1 VUs  22.8s/30s
+
+running (0m26.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  79% ] 1 VUs  23.8s/30s
+
+running (0m27.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  83% ] 1 VUs  24.8s/30s
+
+running (0m28.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  86% ] 1 VUs  25.8s/30s
+
+running (0m29.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  89% ] 1 VUs  26.8s/30s
+
+running (0m30.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  93% ] 1 VUs  27.8s/30s
+
+running (0m31.0s), 1/1 VUs, 2 complete and 0 interrupted iterations
+default   [  96% ] 1 VUs  28.8s/30s
+
+running (0m32.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default   [  99% ] 1 VUs  29.8s/30s
+
+running (0m33.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m34.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m35.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m36.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m37.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m38.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m39.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m40.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m41.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m42.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+
+running (0m43.0s), 1/1 VUs, 3 complete and 0 interrupted iterations
+default ↓ [ 100% ] 1 VUs  30s
+time="2026-12-10T06:56:59+02:00" level=info msg="Mock LLM during the run: 8 calls, peak 1 in flight at once (since the mock started or was reset)" source=console
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✓ 'rate>0.99' rate=100.00%
+
+    http_req_duration{name:POST /assistant/messages}
+    ✓ 'p(95)<4000' p(95)=2.43s
+    ✓ 'p(99)<8000' p(99)=2.45s
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 8       0.185472/s
+    checks_succeeded...: 100.00% 8 out of 8
+    checks_failed......: 0.00%   0 out of 8
+
+    ✓ assistant 200
+    ✓ assistant has reply
+
+    HTTP
+    http_req_duration.....................: avg=919.15ms min=429.83µs med=65.74ms max=2.46s  p(90)=2.29s  p(95)=2.38s  p(99)=2.44s 
+      { expected_response:true }..........: avg=919.15ms min=429.83µs med=65.74ms max=2.46s  p(90)=2.29s  p(95)=2.38s  p(99)=2.44s 
+      { name:POST /assistant/messages }...: avg=2.18s    min=1.97s    med=2.15s   max=2.46s  p(90)=2.41s  p(95)=2.43s  p(99)=2.45s 
+    http_req_failed.......................: 0.00%  0 out of 12
+    http_reqs.............................: 12     0.278209/s
+
+    EXECUTION
+    iteration_duration....................: avg=10.23s   min=7.45s    med=10.96s  max=11.52s p(90)=11.49s p(95)=11.51s p(99)=11.52s
+    iterations............................: 4      0.092736/s
+    vus...................................: 1      min=0       max=1
+    vus_max...............................: 1      min=1       max=1
+
+    NETWORK
+    data_received.........................: 10 kB  232 B/s
+    data_sent.............................: 3.4 kB 80 B/s
+
+
+
+
+running (0m43.1s), 0/1 VUs, 4 complete and 0 interrupted iterations
+default ✓ [ 100% ] 1 VUs  30s
