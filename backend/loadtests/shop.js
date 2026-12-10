@@ -169,10 +169,12 @@ function browse(data) {
 
 function shop(data) {
   // VUs sharing a user must not touch the same cart line, or one deletes what
-  // another is about to update. Picking the product from the VU number keeps
-  // them apart (VUs on one user have different numbers).
-  const token = data.tokens[__VU % data.tokens.length];
-  const product = data.products[__VU % data.products.length];
+  // another is about to update. VUs on one user are __VU, __VU + USERS,
+  // __VU + 2*USERS, ...; dividing by the user count gives each of them its own
+  // product (until VUs exceed users × products, 500 with the defaults).
+  const users = data.tokens.length;
+  const token = data.tokens[__VU % users];
+  const product = data.products[Math.floor((__VU - 1) / users) % data.products.length];
   const params = (name) => jsonParams(token, name);
 
   group("shop", () => {
