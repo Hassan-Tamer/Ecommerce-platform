@@ -10,7 +10,6 @@ from google.adk.sessions import BaseSessionService, DatabaseSessionService
 from google.genai import types
 
 from app.db.config import get_database_url
-from app.db.models import User
 
 from .agent import ASSISTANT_APP_NAME, root_agent
 from .schemas import AssistantMessageOut, parse_assistant_output
@@ -95,7 +94,7 @@ def _text_from_event(event) -> str | None:
 
 
 async def reply_for_user(
-    user: User,
+    user_id: int,
     message: str,
     *,
     authorization: str | None = None,
@@ -105,10 +104,10 @@ async def reply_for_user(
         raise HTTPException(status_code=422, detail="Message cannot be empty")
 
     runner, session_service = _runtime()
-    user_id = str(user.id)
-    session_id = f"shop-{user.id}"
+    session_id = f"shop-{user_id}"
+    adk_user_id = str(user_id)
 
-    await _ensure_session(session_service, user_id=user_id, session_id=session_id)
+    await _ensure_session(session_service, user_id=adk_user_id, session_id=session_id)
 
     content = types.Content(role="user", parts=[types.Part(text=text)])
 
@@ -119,7 +118,7 @@ async def reply_for_user(
     try:
         reply: str | None = None
         async for event in runner.run_async(
-            user_id=user_id,
+            user_id=adk_user_id,
             session_id=session_id,
             new_message=content,
             state_delta=state_delta,
@@ -128,19 +127,19 @@ async def reply_for_user(
             if maybe:
                 reply = maybe
     except Exception as exc:
-        logger.exception("Assistant request failed for user %s", user.id)
+        logger.exception("Assistant request failed for user %s", user_id)
         _count_reply("failed")
         raise HTTPException(status_code=502, detail="Assistant failed to respond") from exc
 
     if not reply:
-        logger.warning("Assistant returned no final text for user %s", user.id)
+        logger.warning("Assistant returned no final text for user %s", user_id)
         _count_reply("empty")
         raise HTTPException(status_code=502, detail="Assistant returned an empty reply")
 
     try:
         output = parse_assistant_output(reply)
     except ValueError as exc:
-        logger.exception("Assistant output was not usable for user %s", user.id)
+        logger.exception("Assistant output was not usable for user %s", user_id)
         _count_reply("unusable")
         raise HTTPException(status_code=502, detail="Assistant returned an empty reply") from exc
     _count_reply("ok")
