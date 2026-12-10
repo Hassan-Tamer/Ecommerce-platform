@@ -6,9 +6,10 @@ from functools import lru_cache
 import sentry_sdk
 from fastapi import HTTPException
 from google.adk.runners import Runner
-from google.adk.sessions import InMemorySessionService
+from google.adk.sessions import BaseSessionService, DatabaseSessionService
 from google.genai import types
 
+from app.db.config import get_database_url
 from app.db.models import User
 
 from .agent import ASSISTANT_APP_NAME, root_agent
@@ -25,9 +26,24 @@ def _count_reply(outcome: str) -> None:
 _sessions_ready: set[str] = set()
 
 
+# ADK keeps conversations in Postgres, in the "adk" schema (migration
+# 20251210_017), so they survive restarts and are shared by every worker.
+# It uses its own async engine and pool, next to the app's sync one: count
+# both when sizing against max_connections.
+ADK_DB_SCHEMA = "adk"
+
+
+def _session_service() -> DatabaseSessionService:
+    return DatabaseSessionService(
+        db_url=get_database_url(),
+        connect_args={"options": f"-c search_path={ADK_DB_SCHEMA}"},
+        pool_timeout=10,
+    )
+
+
 @lru_cache
-def _runtime() -> tuple[Runner, InMemorySessionService]:
-    session_service = InMemorySessionService()
+def _runtime() -> tuple[Runner, BaseSessionService]:
+    session_service = _session_service()
     runner = Runner(
         agent=root_agent,
         app_name=ASSISTANT_APP_NAME,
@@ -37,7 +53,7 @@ def _runtime() -> tuple[Runner, InMemorySessionService]:
 
 
 async def _ensure_session(
-    session_service: InMemorySessionService,
+    session_service: BaseSessionService,
     *,
     user_id: str,
     session_id: str,
@@ -45,14 +61,23 @@ async def _ensure_session(
     key = f"{user_id}:{session_id}"
     if key in _sessions_ready:
         return
-    try:
-        await session_service.create_session(
-            app_name=ASSISTANT_APP_NAME,
-            user_id=user_id,
-            session_id=session_id,
-        )
-    except Exception:
-        logger.debug("Session may already exist for %s", key, exc_info=True)
+    # The session may already be in the database from an earlier process or
+    # another worker; only create it when it isn't.
+    existing = await session_service.get_session(
+        app_name=ASSISTANT_APP_NAME,
+        user_id=user_id,
+        session_id=session_id,
+    )
+    if existing is None:
+        try:
+            await session_service.create_session(
+                app_name=ASSISTANT_APP_NAME,
+                user_id=user_id,
+                session_id=session_id,
+            )
+        except Exception:
+            # Another worker created it between the check and now.
+            logger.debug("Session may already exist for %s", key, exc_info=True)
     _sessions_ready.add(key)
 
 
