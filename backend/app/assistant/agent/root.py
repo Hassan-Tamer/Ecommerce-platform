@@ -14,6 +14,9 @@ ASSISTANT_MODEL = os.getenv("ASSISTANT_MODEL", "groq/qwen/qwen3.8-27b").strip()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "").strip().strip('"').strip("'")
 if GROQ_API_KEY:
     os.environ["GROQ_API_KEY"] = GROQ_API_KEY
+# Send model calls somewhere else, such as the load-test mock
+# (loadtests/mock_llm.py). Unset: the provider's own API.
+ASSISTANT_LLM_BASE_URL = os.getenv("ASSISTANT_LLM_BASE_URL", "").strip()
 
 
 class _GroqShopLlm(LiteLlm):
@@ -32,6 +35,7 @@ _llm = _GroqShopLlm(
     model=ASSISTANT_MODEL,
     api_key=GROQ_API_KEY,
     extra_body={"reasoning_effort": "none"},
+    **({"api_base": ASSISTANT_LLM_BASE_URL} if ASSISTANT_LLM_BASE_URL else {}),
 )
 
 root_agent = Agent(
