@@ -31,16 +31,16 @@ const PROFILES = {
       { duration: "30s", target: 0 },
     ],
   },
-  // Beyond normal: where does it start to break?
+  // Beyond normal: where does it start to break? 7 minutes.
   stress: {
     stages: [
       { duration: "1m", target: 50 },
-      { duration: "2m", target: 50 },
+      { duration: "1m", target: 50 },
       { duration: "1m", target: 100 },
-      { duration: "2m", target: 100 },
+      { duration: "1m", target: 100 },
       { duration: "1m", target: 200 },
-      { duration: "2m", target: 200 },
-      { duration: "1m", target: 0 },
+      { duration: "1m30s", target: 200 },
+      { duration: "30s", target: 0 },
     ],
   },
 };

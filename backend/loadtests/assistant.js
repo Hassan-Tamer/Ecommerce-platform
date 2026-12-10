@@ -20,7 +20,6 @@ const MOCK_URL = (__ENV.MOCK_URL || "http://127.0.0.1:8099").replace(/\/$/, "");
 const PROFILE = __ENV.PROFILE || "smoke";
 // Spends real money and quota on the real LLM. Only for a deliberate smoke run.
 const ALLOW_REAL_LLM = __ENV.ALLOW_REAL_LLM === "1";
-const USERS = Number(__ENV.USERS || 5);
 const PASSWORD = __ENV.LOADTEST_PASSWORD || "LoadTest-Passw0rd!";
 
 const PROFILES = {
@@ -33,16 +32,16 @@ const PROFILES = {
       { duration: "30s", target: 0 },
     ],
   },
-  // Steps past the DB pool (15 connections by default) to find the limit.
+  // Steps past the DB pool (15 connections by default) to find the limit. 7 minutes.
   stress: {
     stages: [
       { duration: "1m", target: 10 },
-      { duration: "2m", target: 10 },
+      { duration: "1m", target: 10 },
       { duration: "1m", target: 25 },
-      { duration: "2m", target: 25 },
+      { duration: "1m", target: 25 },
       { duration: "1m", target: 50 },
-      { duration: "2m", target: 50 },
-      { duration: "1m", target: 0 },
+      { duration: "1m30s", target: 50 },
+      { duration: "30s", target: 0 },
     ],
   },
 };
@@ -109,13 +108,12 @@ function postWaitingForRateLimit(path, body, name, ...expected) {
   fail(`${name} still rate-limited after 6 attempts`);
 }
 
-function loginOrRegister(i) {
-  const email = `loadtest+${i}@example.com`;
+function loginOrRegister(email, name) {
   const login = postWaitingForRateLimit("/auth/login", { email, password: PASSWORD }, "POST /auth/login", 200, 401);
   if (login.status === 200) return login.json("token");
   const register = postWaitingForRateLimit(
     "/auth/register",
-    { name: `Load Test ${i}`, email, password: PASSWORD, confirm_password: PASSWORD },
+    { name, email, password: PASSWORD, confirm_password: PASSWORD },
     "POST /auth/register",
     200,
   );
@@ -136,14 +134,14 @@ export function setup() {
   const health = http.get(`${BASE_URL}/health`);
   if (health.status !== 200) fail(`API not reachable at ${BASE_URL} (status ${health.status})`);
 
-  const tokens = [];
-  for (let i = 1; i <= USERS; i++) tokens.push(loginOrRegister(i));
+  // The probe uses its own account, so it doesn't add to any VU's session.
+  const probeToken = loginOrRegister("loadtest+1@example.com", "Load Test 1");
 
   // Send one message and see whether the mock counted it. This is the only
   // way to know the API isn't calling the real (paid) LLM.
   const before = mockStats();
   const probe = http.post(`${BASE_URL}/assistant/messages`, JSON.stringify({ message: "Do you have a jacket?" }),
-    jsonParams(tokens[0], "setup probe"));
+    jsonParams(probeToken, "setup probe"));
   const after = mockStats();
   const usesMock = before && after && after.calls > before.calls;
 
@@ -160,15 +158,23 @@ export function setup() {
     console.log(`Mock LLM: ${after.latency_ms} ms per call, ${after.tool_rounds} tool round(s) per message`);
   }
 
-  return { tokens, mockBefore: after };
+  return { mockBefore: after };
 }
 
 // ---------------------------------------------------------------- journey
 
+// The API keeps one agent session per user. If VUs shared accounts, several
+// would write to the same session at once and the run would measure ADK's
+// write conflicts, not the API. So each VU logs in with its own account
+// (loadtest-chat+<VU>@example.com, registered on first use) and its session
+// only ever gets one message at a time. With --local-ips each VU also has its
+// own IP, so these logins stay under the 10/minute per-IP limit.
+let vuToken = null;
+
 export default function (data) {
-  const token = data.tokens[__VU % data.tokens.length];
+  if (!vuToken) vuToken = loginOrRegister(`loadtest-chat+${__VU}@example.com`, `Load Test Chat ${__VU}`);
   const res = http.post(`${BASE_URL}/assistant/messages`, JSON.stringify({ message: pick(QUESTIONS) }),
-    jsonParams(token, MSG));
+    jsonParams(vuToken, MSG));
 
   check(res, {
     "assistant 200": (r) => r.status === 200,
